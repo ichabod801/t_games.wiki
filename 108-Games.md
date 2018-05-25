@@ -1,7 +1,7 @@
 Originally, the plan was to have an initial release about [[60 games|Original Game List]] (enough to flesh out the menu categories), and then build up to 108 games. Why? Because 108 is such a cool number (1^1 x 2^2 x 3^3, and other reasons). Of course, now the plan is to have a curtailed list of about 25 games, and then build up to the original 60 odd games. That doesn't stop us from then building up to 108 games, however. Here are some ideas I had for building up to 108 games.
 
 * board
-  * displace: checkers, yamato, conway's life
+  * displace: checkers, yamato, [[Conway's Life]]
   * race: parchesi, maze generator
   * space: Tic-Tac-Toe (MNK), 3D tic-tac-toe, quantum tic-tac-toe, niner, reversi
   * theme: the landlord game
