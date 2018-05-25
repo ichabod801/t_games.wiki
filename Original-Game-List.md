@@ -45,6 +45,6 @@ This is the original list of games (sort of) that I had planned to make for the 
 
 Games in italics have already been coded.
 
-Note that there was another sub-category under board games originally (Chase Games). However the two games in it were forced wins for one side (Fox and Geese) or had rules lost to history (Tafl). Originally the solitaire section was organized differently, based on Wikipedia. I redid it based on David Parlett's work, which is also where I got the categories for Board Games and Card Games. The Dice Game categories come from Reiner Knizia's Dice Games Properly Explained. The other categories I came up with myself. 
+Note that there was another sub-category under board games originally (Chase Games). However the two games in it were forced wins for one side (Fox and Geese) or had rules lost to history (Tafl). Originally the solitaire section was organized differently, based on Wikipedia. I redid it based on David Parlett's work (with some modifications), which is also where I got the categories for Board Games and Card Games. The Dice Game categories come from Reiner Knizia's Dice Games Properly Explained. The other categories I came up with myself. 
 
 The original idea was to have two games in every category, so that the menu system would be at least minimally fleshed out. Since that is not going to happen (for the first release anyway), the categories are going to be trimmed back until more games have been programmed (see issue #4).
