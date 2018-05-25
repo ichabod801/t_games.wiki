@@ -1,0 +1,40 @@
+Originally, the plan was to have an initial release about [[Original Games|60 games]] (enough to flesh out the menu categories), and then build up to 108 games. Why? Because 108 is such a cool number (1^1 x 2^2 x 3^3, and other reasons). Of course, now the plan is to have a curtailed list of about 25 games, and then build up to the original 60 odd games. That doesn't stop us from then building up to 108 games, however. Here are some ideas I had for building up to 108 games.
+
+* board
+  * displace: checkers, yamato, conway's life
+  * race: parchesi, maze generator
+  * space: Tic-Tac-Toe (MNK), 3D tic-tac-toe, quantum tic-tac-toe, niner, reversi
+  * theme: the landlord game
+  * war: Star Trek text game, swords (melee), sorcery (wizard)
+* dice
+  * jeopardy: two die pig, piglett
+* card
+  * matching: memory
+  * shedding: psychotic eights (crazy eights with random options, but 8s do something)
+  * solitaire: strategy, terrace, bouquet
+* gambling
+  * cards: poker, acey ducey
+  * other: horse races (bit races?).
+* other
+  * simulation: santa paravia, oregon trail, basket ball (robot wars?), lunar/lem/rocket (101)
+* other
+  * rouge-like: rogue
+* other
+  * word: 20 questions
+* puzzles: Sliding puzzle, mastermind, math quiz, mine sweeper
+* tile games: Dominoes, maj hong solitaire with characters (as graph of distribution to show heights).
+* unknown: three musketeer's (gamut of games), fencing (101 basic computer games), darts (101), nim (101), boggle, mille bornes
+
+unformed ideas: rubik's sudoku? (2d, 9x9 rubik's sytle puzzle). OS hacking. Wizardry? Stratego? Coder (themed board game, start in high school, have to get cards/points to graduate, then under grad, and grad school, and work. You can skip to work after any graduation, but winning work is easier with more education, and work may send you back to school (obsolete card/space). Same track, but different card piles?)
+
+Other solitaire games: 
+
+* Yukon, Poker, Baker's Dozen, Good Measure, Little Spider, Accordion [thespruce.com]
+* cruel, tripeaks [solitairecentral.com]
+* including all of the above would flesh out the 108 games. (double check that count and redo the list)
+* accordion, fortune's favor, westfield (easy according to solitaire laboratory.com)
+* aces up (solitude site)
+* aces and kings, demons and thieves (by Thomas Warfield, pretty good solitaire site)
+* quadrille, sultan, single rail, olga, step-up, monte carlo, interregnum, labyrinth, flip flop, st. helena, crescent, bouquet, kings, striptease. (review of Parlett's Solitaire, picking an interesting one with odds in favor (if possible) from each chapter)
+
+Note that in the current plan for the initial release, there are no games starting with the letters E, J, O, U, V, or X.
