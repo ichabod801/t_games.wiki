@@ -1,0 +1,2 @@
+* [[Home]]
+* [[Original Game List]]
