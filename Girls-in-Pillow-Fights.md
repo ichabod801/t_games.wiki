@@ -1,0 +1,68 @@
+From | To | Move
+-----+----+-----
+Backgammon | Connect Four | move a piece vertically
+Battleships | Canfield | free random hit
+Battleships | Pig | bonus shot if you get a hit
+Battleships | Hunt the Wumpus | learn the location of a specific ship type
+Blackjack | Ninety-Nine | the dealer can't draw | *their turn is skipped*
+Canfield | Blackjack | build a jack on any thing
+Connect Four | Roulette | your opponent's next move is random
+Connect Four | Hunt the Wumpus | reverse one column
+Craps | Crazy Eights | next roll is an eight
+Crazy Eights | Strategy | can match one lower or higher in rank
+Cribbage | Backgammon | pairs score four points for one round
+Cribbage | Craps | discard a card and get a new one
+Cribbage | Crazy Eights | skip the next player's turn play phase
+Freecell | Hamurabi | put a free cell card on any tableau pile
+Forty Thieves | Freecell | move any one card from the waste
+Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
+Hamurabi | Cribbage | *stop the next set of rats*
+Hamurabi | Yacht | *+1 to grain yield next turn*
+Hangman | Craps | *your craps winnings go into your treasury*
+Hunt the Wumpus | Pig | giant bats
+Hunt the Wumpus | Battleships | moves the wumpus
+Hunt the Wumpus | Hangman | *learn where the nearest pit is*
+Klondike | Battleships | *flip over one hidden card. If you can use it, do so*
+Klondike | Hangman | *move any one jack to the top of the waste*
+Klondike | Solitaire Dice | *place one card from the stock at the end of the stock*
+Ninety-Nine | Blackjack | pass without losing a token
+Ninety-Nine | Crazy Eights | *eights and nines are reversed for one play*
+Ninety-Nine | yacht | *if you have a pair of a card you can play, play both*
+Pig | Battleships | roll a two
+Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
+Pig | Solitaire Dice | pick one of two rolls
+Rock-Paper-Scissors | Forty Thieves | *loss counts as draw*
+Roulette | Blackjack | *the next spin will be black*
+Roulette | Connect Four | make a corner bet, one of them will win at 4:1
+Roulette | Klondike | *the next spin will be a multiple of 7*
+Solitaire Dice | Freecell | free ride
+Strategy | Roulette | *switch two adjacent cards in a pile*
+Yacht | Rock-Paper-Scissors | *change one die to a 3*
+
+Italicized moves are not coded yet.
+
+Game | Confusion
+-----+----------
+Backgammon | I'm sorry, I didn't catch that.
+Battleships | Gesundheit
+Blackjack | ValueError: gipf
+Canfield | I'm sorry, I don't speak Flemish.
+Connect Four | Yeah, just go two blocks up and take a right. You can't miss it.
+Craps | Look, I only speak two languages: English and Bad English.
+Crazy Eights | I'm sorry, I quit gipfing for Lent.
+Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
+Freecell | There are no valid moves for the gipf of spades.
+Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
+Pig | Say what?
+Roulette | That bet is not available on this layout.
+Solitaire Dice | I don't understand.
+Wumpus | You're hunting a wumpus, not a gipf.
+
+Unused confusions:
+
+* Does not compute.
+* Tamsk.
+* No hablo Ingles.
+* No thank you.
+* My hovercraft is full of eels.
+* Non sequitur, one-love.
