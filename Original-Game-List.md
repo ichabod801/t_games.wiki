@@ -1,7 +1,7 @@
 This is the original list of games (sort of) that I had planned to make for the first release of t_games. Once I got working on it, even in retirement, I realized it was too much. Of course, starting over twice didn't help, but it is what it is.
 
 * board
-  * displace: Mancala, Chess (wrapper for Sunfish), *Battleships*
+  * displace: Mancala, [[Chess]], *Battleships*
   * race: *Backgammon*, [[Snakes and Ladders]]
   * space: *Connect Four*, Halma
 * card
