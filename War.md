@@ -1,0 +1,1 @@
+War, being totally mindless except in a few variations, should have an auto-play feature that just plays the whole game for you. I used to have a program that did this, I think I wrote it one day when I was bored at work. I can't find it anywhere, but I haven't looked too hard since it shouldn't be hard to recreate.
