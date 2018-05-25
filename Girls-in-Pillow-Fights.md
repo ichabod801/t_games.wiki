@@ -1,5 +1,5 @@
 From | To | Move
------+----+-----
+---- | -- | -----
 Backgammon | Connect Four | move a piece vertically
 Battleships | Canfield | free random hit
 Battleships | Pig | bonus shot if you get a hit
@@ -42,7 +42,7 @@ Yacht | Rock-Paper-Scissors | *change one die to a 3*
 Italicized moves are not coded yet.
 
 Game | Confusion
------+----------
+---- | ---------
 Backgammon | I'm sorry, I didn't catch that.
 Battleships | Gesundheit
 Blackjack | ValueError: gipf
