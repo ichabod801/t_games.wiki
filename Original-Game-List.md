@@ -27,7 +27,7 @@ This is the original list of games (sort of) that I had planned to make for the 
   * shedding: *Crazy eights*, Spit
   * rummy: Rummy, Tonk
   * accumulating: [[War]], *Ninety-Nine*
-  * other: [[Golf II]], [[Peace and Love]]
+  * other: [[Golf II]], [Peace and Love](http://xenomind.com/index.php?title=Peace_and_Love)
 * dice
   * jeopardy: *Pig*, Zip
   * category: *Yacht*, Poker Dice
