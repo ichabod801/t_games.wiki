@@ -1,0 +1,1 @@
+The idea for this was to write a wrapper for the Sunfish Chess engine.
