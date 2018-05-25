@@ -1,0 +1,1 @@
+Snakes and Ladders (or Chutes and Ladders) was originally a moralistic game. When you did good things, you got a ladder, when you did bad things, you got a snake. I wanted to have messages like that while playing the game, either Buddhist or tech/office oriented.
