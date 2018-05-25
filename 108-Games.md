@@ -35,6 +35,6 @@ Other solitaire games:
 * accordion, fortune's favor, westfield (easy according to solitaire laboratory.com)
 * aces up (solitude site)
 * aces and kings, demons and thieves (by Thomas Warfield, pretty good solitaire site)
-* quadrille, sultan, single rail, olga, step-up, monte carlo, interregnum, labyrinth, flip flop, st. helena, crescent, bouquet, kings, striptease. (review of Parlett's Solitaire, picking an interesting one with odds in favor (if possible) from each chapter)
+* quadrille, sultan, single rail, olga, step-up, monte carlo, interregnum, labyrinth, flip flop, st. helena, crescent, bouquet, kings, striptease. (review of Parlett's Solitaire, picking an interesting one with odds in favor (if possible) from each chapter.) Also note that Terrace is one of his top three recommendations.
 
 Note that in the current plan for the initial release, there are no games starting with the letters E, J, O, U, V, or X.
