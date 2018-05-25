@@ -1,0 +1,3 @@
+This would be a text version of the game played by David Lightman in the movie War Games. Obviously and of course, Global Thermonuclear War cannot be implemented until [[Chess]] is implemented. Then when you try to play Global Thermonuclear War, the game would ask you "Wouldn't you prefer a nice game of Chess?"
+
+Of course, that would be the only way to win. If you play the game of Chess, you would be marked as winning a game of Global Thermonuclear War. If you insisted on playing Global Thermonuclear War, you would lose, no matter what you did. Even if you didn't make any attacks, some rogue nation or terrorist would blow up a nuke somewhere, and the WWW III would start.
