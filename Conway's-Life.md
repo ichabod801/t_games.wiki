@@ -1,0 +1,3 @@
+Conway's Game of Life is a cellular automata, not a person to person game. However, it can be made into a person to person game. Each player has living cells of their color/symbol at the start of a turn. Each play can add one piece to the board. Then you do a new generation under Conway's rules, with both player's pieces counting together. Since new cells grow when there are exactly three neighbors, you can assign the new cell to whoever has the majority of neighbors. The game can start with each player playing a few pieces at random, and ends when only one player has pieces alive.
+
+I didn't come up with this idea. I need to track down who did so I can give them credit. IIRC, player move simultaneously.
