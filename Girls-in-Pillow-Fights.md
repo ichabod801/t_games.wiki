@@ -52,6 +52,7 @@ Craps | Look, I only speak two languages: English and Bad English.
 Crazy Eights | I'm sorry, I quit gipfing for Lent.
 Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
 Freecell | There are no valid moves for the gipf of spades.
+Hamurabi | The priests of Gipf reject your offering.
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
 Roulette | That bet is not available on this layout.
