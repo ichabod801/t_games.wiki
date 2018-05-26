@@ -18,7 +18,7 @@ Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
 Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
-Hangman | Craps | *your craps winnings go into your treasury*
+Hangman | Craps | Get a random correct letter for free.
 Hunt the Wumpus | Pig | giant bats
 Hunt the Wumpus | Battleships | moves the wumpus
 Hunt the Wumpus | Hangman | *learn where the nearest pit is*
@@ -53,6 +53,7 @@ Crazy Eights | I'm sorry, I quit gipfing for Lent.
 Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
 Freecell | There are no valid moves for the gipf of spades.
 Hamurabi | The priests of Gipf reject your offering.
+Hangman | Tamsk.
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
 Roulette | That bet is not available on this layout.
@@ -62,7 +63,6 @@ Wumpus | You're hunting a wumpus, not a gipf.
 Unused confusions:
 
 * Does not compute.
-* Tamsk.
 * No hablo Ingles.
 * No thank you.
 * My hovercraft is full of eels.
