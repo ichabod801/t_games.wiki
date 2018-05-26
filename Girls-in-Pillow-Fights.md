@@ -16,8 +16,8 @@ Cribbage | Crazy Eights | skip the next player's turn play phase
 Freecell | Hamurabi | put a free cell card on any tableau pile
 Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
-Hamurabi | Cribbage | *stop the next set of rats*
-Hamurabi | Yacht | *+1 to grain yield next turn*
+Hamurabi | Cribbage | stop the next set of rats
+Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | *your craps winnings go into your treasury*
 Hunt the Wumpus | Pig | giant bats
 Hunt the Wumpus | Battleships | moves the wumpus
