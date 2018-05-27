@@ -22,9 +22,9 @@ Hangman | Craps | Get a random correct letter for free.
 Hunt the Wumpus | Pig | giant bats
 Hunt the Wumpus | Battleships | moves the wumpus
 Hunt the Wumpus | Hangman | learn where the nearest pit is
-Klondike | Battleships | *flip over one hidden card. If you can use it, do so*
-Klondike | Hangman | *move any one jack to the top of the waste*
-Klondike | Solitaire Dice | *place one card from the stock at the end of the stock*
+Klondike | Battleships | move one down card to the top of the waste
+Klondike | Hangman | move any one jack to the top of the waste
+Klondike | Solitaire Dice | place one card from the waste at the end of the waste
 Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | *eights and nines are reversed for one play*
 Ninety-Nine | yacht | *if you have a pair of a card you can play, play both*
@@ -54,6 +54,7 @@ Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
 Freecell | There are no valid moves for the gipf of spades.
 Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
+Klondike | My hovercraft is full of eels.
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
 Roulette | That bet is not available on this layout.
@@ -65,7 +66,6 @@ Unused confusions:
 * Does not compute.
 * No hablo Ingles.
 * No thank you.
-* My hovercraft is full of eels.
 * Non sequitur, one-love.
 
 [[Graph Plan]]
