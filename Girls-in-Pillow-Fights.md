@@ -21,7 +21,7 @@ Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | Get a random correct letter for free.
 Hunt the Wumpus | Pig | giant bats
 Hunt the Wumpus | Battleships | moves the wumpus
-Hunt the Wumpus | Hangman | *learn where the nearest pit is*
+Hunt the Wumpus | Hangman | learn where the nearest pit is
 Klondike | Battleships | *flip over one hidden card. If you can use it, do so*
 Klondike | Hangman | *move any one jack to the top of the waste*
 Klondike | Solitaire Dice | *place one card from the stock at the end of the stock*
