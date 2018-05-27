@@ -67,3 +67,5 @@ Unused confusions:
 * No thank you.
 * My hovercraft is full of eels.
 * Non sequitur, one-love.
+
+[[Graph Plan]]
