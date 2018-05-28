@@ -1,0 +1,37 @@
+This is my plan for the developnment process for t_games. I feel it is kind of pompous to give it a name, but this document will be easier to read if I do so. Therefore, I call it _Quality-Emphasis Development_ (QED).
+
+The main idea of QED is the **Mandoshawan Principle**: "_Time not important. Only quality important._" The t_games project is an open-source project and an entertainment package. We don't need timeboxing, schedules, and metrics to report to the management we don't have. But we (I) want to produce a quality product. Just because it's only a text interface doesn't mean it can't be a really good text interface.
+
+## Principles
+
+The principles of QED are as follows:
+
+**Incremental**: Work is done by feature. Each feature is taken fully through the development process as it's own release. This can result in a rapid release cycle, but _that is not the point_. If the features are taking a long time to complete, that will slow the release schedule, and that is perfectly fine. The point is to give each feature the attention necessary to do it well.
+
+**Plan by Feature**: Each phase will have a set of features for it determined at the beginning.
+
+**Features are Pulled**: Features are pulled by developers to work on as programming time becomes available. 
+
+**Blackboxed**: Features are produced in a black box, which is to say that the development process for the feature is up to the developer working on it. Features go into the box, and ready to test code comes out of it. What goes on inside the box is willfully unknown. Two exceptions are a _pass response_ (the developer does not feel they can complete the feature) or _chop request_ (stating that the feature is too large or complicated, and needs to be split into a base and sub-features, with recommendations and reasoning). While code coming out of the blackbox is not expected to be fully tested, it is expected to work in at least the most basic case, and be a fair attempt at passing the qualitybox.
+
+**Qualityboxed**: Features are not released until the four inspections of the qualitybox are completed: user testing (see the [[Testing Guide]]), interface review (does it meet the [[Interface Guide]]), code review (does it meet the [[Style Guide]]), and documentation check (see the [[Documentation Checklist]]).
+
+**Forest vs. Trees**: Phases alternate between forest phases and tree phases. Tree phases work on features that are relatively independent of each other. Examples could include individual games, new general commands, and so on. Forest phases focus on changes that could affect the whole system, such as changes to the support code or the underlying interface. After every tree phase there should be a review of problems faced and desires found in developing the trees (or from users). Those become the features of the forest phase. After each forest phase the list of request features should be reviewed to select which ones will be available for pulling in the next tree phase.
+
+**Boxboard**: Each phase will have a boxboard, showing for each feature the parts of the blackbox and the quality box that are in progress, completed, or not started. This tells us where we are.
+
+**Feature Groups**: Features may be grouped together, typically in the case of a chop request. There is no release until all of the features in the feature group are completed. Note that not all of the features in a chop request will necessarily be in the resulting feature request. Some of them may be deemed unneccesary for the release.
+
+**Adaptive Integration**: Since the features are being developed independently, how they integrate together needs to be flexible.
+
+## GitHub Implementation
+
+The phase's boxboard is done as a project. The rows are the features selected for the phase.
+
+Each feature is a milestone. Each feature starts with five issues: develop, user testing, interface review, code review, and documentation check. This part is a bit of a pain in terms of GitHub, but it will just have to be dealt with. As each of the five base issues are completed (manually), the boxboard for the phase is updated. A feature is not limited to these five issues, and other issue can be added based on obstacles encountered during development and problems found during qualityboxing. 
+
+Each feature gets its own dev branch off of master for the development, and then a quality branch off of the dev branch. All testing is done in the quality branch, all fixing done based on testing are done in the dev branch. The dev branch is repeatedly merged back into the quality branch until the feature passes the quality box. Then the quality branch is merged into the master branch.
+
+## Acknowledgements
+
+QED was built based on Feature Driven Development and the Kanban methodology.
