@@ -26,8 +26,8 @@ Klondike | Battleships | move one down card to the top of the waste
 Klondike | Hangman | move any one jack to the top of the waste
 Klondike | Solitaire Dice | place one card from the waste at the end of the waste
 Ninety-Nine | Blackjack | pass without losing a token
-Ninety-Nine | Crazy Eights | *eights and nines are reversed for one play*
-Ninety-Nine | yacht | *if you have a pair of a card you can play, play both*
+Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
+Ninety-Nine | yacht | gain a token
 Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
