@@ -1,6 +1,6 @@
 First of all, there's the hub: Battleships, Hunt the Wumpus, and Pig. They were the first three games coded, and they can all gipf to each other.
 
-Then there are three cycles from the hub and back to it. The Battleships to Pig cycle (Canfield, Blackjack, Ninety-Nine, Yacht, RPS, and Forty Thieves); the Pig to Hunt the Wumpus cycle (Solitaire Dice, Freecell, Hamurabi, Cribbage, Backgammon, and Connect Four); and the Hunt the Wumpus to Battleships cycle (Hangman, Craps, Crazy Eights, Strategy, Roulette, and Klondike.
+Then there are three cycles from the hub and back to it. The Battleships to Pig cycle (Canfield, Blackjack, Ninety-Nine, Yacht, RPS, and Forty Thieves); the Pig to Hunt the Wumpus cycle (Solitaire Dice, Freecell, Hamurabi, Cribbage, Backgammon, and Connect Four); and the Hunt the Wumpus to Battleships cycle (Hangman, Craps, Crazy Eights, Strategy, Roulette, and Klondike).
 
 With a central hub that's a loop, and three cycles looping from and back to the hub, that makes it a connected graph: you can gipf from any game to any other game. There are also cross links between each pair of cycles that make this easier. That gives rise to the first of three principles for the gipf graph:
 
