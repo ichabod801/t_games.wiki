@@ -1,4 +1,5 @@
 * [[Development Process]]
+  * [[Style Guide]]
 * Games
   * [[Original Game List]]
     * [[Chess]]
