@@ -36,7 +36,7 @@ Roulette | Blackjack | the next spin will be black
 Roulette | Connect Four | make a corner bet, one of them will win at 4:1
 Roulette | Klondike | the next spin will be a multiple of 7
 Solitaire Dice | Freecell | free ride
-Strategy | Roulette | *switch two adjacent cards in a pile*
+Strategy | Roulette | switch two adjacent cards in a pile
 Yacht | Rock-Paper-Scissors | *change one die to a 3*
 
 Italicized moves are not coded yet.
@@ -60,11 +60,11 @@ Pig | Say what?
 Roulette | That bet is not available on this layout.
 RPS | No thank you.
 Solitaire Dice | I don't understand.
+Strategy | That does not compute.
 Wumpus | You're hunting a wumpus, not a gipf.
 
 Unused confusions:
 
-* Does not compute.
 * No hablo Ingles.
 * Non sequitur, one-love.
 
