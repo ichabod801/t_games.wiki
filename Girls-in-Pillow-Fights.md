@@ -32,9 +32,9 @@ Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
 Rock-Paper-Scissors | Forty Thieves | loss counts as draw
-Roulette | Blackjack | *the next spin will be black*
+Roulette | Blackjack | the next spin will be black
 Roulette | Connect Four | make a corner bet, one of them will win at 4:1
-Roulette | Klondike | *the next spin will be a multiple of 7*
+Roulette | Klondike | the next spin will be a multiple of 7
 Solitaire Dice | Freecell | free ride
 Strategy | Roulette | *switch two adjacent cards in a pile*
 Yacht | Rock-Paper-Scissors | *change one die to a 3*
