@@ -18,7 +18,7 @@ The principles of QED are as follows:
 
 **Forest vs. Trees**: Phases alternate between forest phases and tree phases. Tree phases work on features that are relatively independent of each other. Examples could include individual games, new general commands, and so on. Forest phases focus on changes that could affect the whole system, such as changes to the support code or the underlying interface. After every tree phase there should be a review of problems faced and desires found in developing the trees (or from users). Those become the features of the forest phase. After each forest phase the list of request features should be reviewed to select which ones will be available for pulling in the next tree phase.
 
-**Boxboard**: Each phase will have a boxboard, showing for each feature the parts of the blackbox and the quality box that are in progress, completed, or not started. This tells us where we are.
+**Boxboard**: Each phase will have a boxboard, showing for each feature the parts of the blackbox and the quality box that are in progress, completed, or not started. It will also have a column of features waiting to be pulled, and one for dependent features (which cannot be pulled until other features are complete). The boxboard tells us where we are.
 
 **Feature Groups**: Features may be grouped together, typically in the case of a chop request. There is no release until all of the features in the feature group are completed. Note that not all of the features in a chop request will necessarily be in the resulting feature request. Some of them may be deemed unneccesary for the release.
 
