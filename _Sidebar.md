@@ -1,5 +1,7 @@
 * [[Development Process]]
   * [[Style Guide]]
+* Game Objects
+  * [[Flags]]
 * Games
   * [[Original Game List]]
     * [[Chess]]
