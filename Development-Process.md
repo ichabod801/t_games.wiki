@@ -26,7 +26,7 @@ The principles of QED are as follows:
 
 ## GitHub Implementation
 
-The phase's boxboard is done as a project. The rows are the features selected for the phase.
+The phase's boxboard is done as a project. The rows are the features selected for the phase. Forest phases will be named like forests, and tree phases will be named like Ents.
 
 Each feature is a milestone. Each feature starts with five issues: develop, user testing, interface review, code review, and documentation check. This part is a bit of a pain in terms of GitHub, but it will just have to be dealt with. As each of the five base issues are completed (manually), the boxboard for the phase is updated. A feature is not limited to these five issues, and other issue can be added based on obstacles encountered during development and problems found during qualityboxing. 
 
