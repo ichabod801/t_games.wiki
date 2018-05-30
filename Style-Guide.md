@@ -1,4 +1,4 @@
-If you tell a typical programmer that the style convention is optional, they will never use it. Therefore nothing is optional.
+If you tell a typical programmer that a style convention is optional, they will never use it. Therefore nothing is optional.
 
 Common sense is not common, intuition is not intuitive, and nothing is self-documenting. Therefore document everything. 
 
