@@ -79,3 +79,5 @@ Names for test cases should follow a ObjectMethodTypeTest naming structure. If a
 **Type hints** should not be used.
 
 **Special methods for binary operators** should use other as the parameter.
+
+If a function or method is more than 50 lines long (not counting the declaration and the docstring), **refactor** it.
