@@ -3,9 +3,10 @@
 * Game Objects
   * [[Flags]]
 * Games
+  * [[Current Game List]]
+    * [[Craps]]
   * [[Original Game List]]
     * [[Chess]]
-    * [[Craps]]
     * [[Global Thermonuclear War]]
     * [[Golf II]]
     * [[Mate]]
