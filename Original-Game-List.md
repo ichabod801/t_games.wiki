@@ -34,9 +34,9 @@ This is the original list of games (sort of) that I had planned to make for the 
   * liar: Dudo, Liar's Dice
   * other: *Solitaire Dice*, [[Mate]]
 * gambling
-  * dice: *Craps*, Mexico
+  * dice: *[[Craps]]*, Mexico
   * cards: *Blackjack*, Baccarat
-  * other: *Roulette*, Slot Machines
+  * other: *Roulette*, [[Slot Machines]]
 * other
   * adventure: *Hunt the Wumpus*, Adventure
   * simulation: *Hamurabi*, [[Space Traders]], [[Global Thermonuclear War]]
