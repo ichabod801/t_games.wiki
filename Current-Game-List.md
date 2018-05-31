@@ -1,0 +1,31 @@
+This is the list of games implemented in the latest release of t_games, with category hierarchy.
+
+* Board Games
+  * Backgammon
+  * Battleships
+  * Connect Four
+* Card Games
+  * Crazy Eights
+  * Cribbage
+  * Ninety-Nine
+  * Solitaire Games
+    * Closed Games
+      * Canfield
+      * Forty Thieves
+      * Klondike
+      * Strategy
+    * Open Games
+      * Freecell
+* Dice Games
+  * Pig
+  * Solitaire Dice
+  * Yacht
+* Gambling Games
+  * Blackjack
+  * [[Craps]]
+  * Roulette
+* Other Games
+  * Hamurabi
+  * Hangman
+  * Hunt the Wumpus
+  * Rock-Paper-Scissors
