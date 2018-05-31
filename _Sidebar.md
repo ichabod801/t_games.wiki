@@ -5,9 +5,11 @@
 * Games
   * [[Original Game List]]
     * [[Chess]]
+    * [[Craps]]
     * [[Global Thermonuclear War]]
     * [[Golf II]]
     * [[Mate]]
+    * [[Slot Machines]]
     * [[Snakes and Ladders]]
     * [[Space Traders]]
     * [[War]]
