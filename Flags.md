@@ -2,8 +2,8 @@ The sixth item in the results for a game is a set of binary flags for things tha
 
 * 1: Options were set by the player.
 * 2: The debug command was used by the player.
-* 4: The game was lost via the quit command.
-* 8: The gipf command was used in this game.
+* 4: The game was ended via the quit command.
+* 8: The player gipfed out of this game.
 * 16: This game was started by the gipf command.
 * 32: The xyzzy command was used in this game.
 * 64: This game was started by the xyzzy command.
