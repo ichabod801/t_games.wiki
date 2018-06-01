@@ -6,7 +6,7 @@ The main idea of QED is the **Mandoshawan Principle**: "_Time not important. Onl
 
 The principles of QED are as follows:
 
-**Incremental**: Work is done by feature. Each feature is taken fully through the development process as it's own release. This can result in a rapid release cycle, but _that is not the point_. If the features are taking a long time to complete, that will slow the release schedule, and that is perfectly fine. The point is to give each feature the attention necessary to do it well.
+**Incremental**: Work is done by feature. Each feature is taken fully through the development process as it's own release. This can result in a rapid release cycle, but _that is not the point_. If the features are taking a long time to complete, that will slow the release schedule, and that is perfectly fine. The point is to give each feature the attention necessary to do it well. Note that if a feature has no visible effect for the user (like code refactoring or updating GitHub documentation), it gets merged into master, but does not get a release.
 
 **Plan by Feature**: Each phase will have a set of features for it determined at the beginning.
 
@@ -16,7 +16,7 @@ The principles of QED are as follows:
 
 **Qualityboxed**: Features are not released until the four inspections of the qualitybox are completed: user testing (see the [[Testing Guide]]), interface review (does it meet the [[Interface Guide]]), code review (does it meet the [[Style Guide]]), and documentation check (see the [[Documentation Checklist]]). Note that if at all possible, the qualityboxing should not be done by the blackboxer. Typically the user testing and interface review should be first, as changes made to the code there could affect the code review and the documentation check.
 
-**Forest vs. Trees**: Phases alternate between forest phases and tree phases. Tree phases work on features that are relatively independent of each other. Examples could include individual games, new general commands, and so on. Forest phases focus on changes that could affect the whole system, such as changes to the support code or the underlying interface. After every tree phase there should be a review of problems faced and desires found in developing the trees (or from users). Those become the features of the forest phase. After each forest phase the list of request features should be reviewed to select which ones will be available for pulling in the next tree phase.
+**Forest vs. Trees**: Phases alternate between forest phases and tree phases. Tree phases work on features that are relatively independent of each other. Examples could include individual games, new general commands, and so on. Forest phases focus on changes that could affect the whole system, such as changes to the support code or the underlying interface. After every tree phase there should be a review of problems faced and desires found in developing the trees (or from users). Those become the features of the forest phase. After each forest phase the list of request features should be reviewed to select which ones will be available for pulling in the next tree phase. There may occasionally be a special phase that does not fall into the forest/tree paradigm. However, special phases each need a review to determine how to avoid them in the future. 
 
 **Boxboard**: Each phase will have a boxboard, showing for each feature the parts of the blackbox and the quality box that are in progress, completed, or not started. It will also have a column of features waiting to be pulled, and one for dependent features (which cannot be pulled until other features are complete). The boxboard tells us where we are.
 
@@ -26,11 +26,11 @@ The principles of QED are as follows:
 
 ## GitHub Implementation
 
-The phase's boxboard is done as a project. The rows are the features selected for the phase. Forest phases will be named like forests, and tree phases will be named like Ents.
+The phase's boxboard is done as a project. Forest phases will be named like forests, and tree phases will be named like Ents. As each of the five parts of the QED process are completed, the boxboard for the phase is updated. Having all five phases (plus the featured list and the deployed list) on GitHub is somewhat unwieldy. I am experimenting with combining user testing and interface review into a Codebox column, and code review and documentation check into a Docbox column.
 
-Each feature is a milestone. Each feature starts with five issues: develop, user testing, interface review, code review, and documentation check. This part is a bit of a pain in terms of GitHub, but it will just have to be dealt with. As each of the five base issues are completed (manually), the boxboard for the phase is updated. A feature is not limited to these five issues, and other issue can be added based on obstacles encountered during development and problems found during qualityboxing. 
+Each feature gets its own dev branch off of master for the development, and then a qual branch off of the dev branch. All testing is done in the qual branch, all fixing done based on testing are done in the dev branch. The dev branch is repeatedly merged back into the qual branch until the feature passes the qualitybox. Then the quality branch is merged into the master branch.
 
-Each feature gets its own dev branch off of master for the development, and then a quality branch off of the dev branch. All testing is done in the quality branch, all fixing done based on testing are done in the dev branch. The dev branch is repeatedly merged back into the quality branch until the feature passes the quality box. Then the quality branch is merged into the master branch.
+The Dodona project contains issues that have been identified but are being held for later phases. It is named after the oracle of the Whispering Oak of Dodona.
 
 ## Acknowledgements
 
