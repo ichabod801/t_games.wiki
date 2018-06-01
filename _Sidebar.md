@@ -2,6 +2,7 @@
   * [[Style Guide]]
 * Game Objects
   * [[Flags]]
+  * [[Programming Games]]
 * Games
   * [[Current Game List]]
     * [[Craps]]
