@@ -20,7 +20,7 @@ This is the original list of games (sort of) that I had planned to make for the 
     * closed
       * sorters: Golf, Quadrille
       * builders: *Canfield*, *Forty Thieves*, *Klondike*
-      * other: Monte Carlo, Accordion
+      * other: *Monte Carlo*, Accordion
 * card
   * trick: Hearts, Spades
   * matching: *Cribbage*, Snip Snap Snorem
