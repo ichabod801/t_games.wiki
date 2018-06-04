@@ -4,11 +4,12 @@ Backgammon | Connect Four | move a piece vertically
 Battleships | Canfield | free random hit
 Battleships | Pig | bonus shot if you get a hit
 Battleships | Hunt the Wumpus | learn the location of a specific ship type
-Blackjack | Ninety-Nine | the dealer can't draw | *their turn is skipped*
+Blackjack | Ninety-Nine | the dealer can't draw
 Canfield | Blackjack | build a jack on any thing
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
 Craps | Crazy Eights | next roll is an eight
+Craps | Monte Carlo | *Randomize the tableau*
 Crazy Eights | Strategy | can match one lower or higher in rank
 Cribbage | Backgammon | pairs score four points for one round
 Cribbage | Craps | discard a card and get a new one
