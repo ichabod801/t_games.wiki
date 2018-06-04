@@ -68,4 +68,4 @@ Unused confusions:
 
 * Non sequitur, one-love.
 
-[[Graph Plan]]
+[[What Graph Plan?]]
