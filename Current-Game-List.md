@@ -13,6 +13,7 @@ This is the list of games implemented in the latest release of t_games, with cat
       * Canfield
       * Forty Thieves
       * Klondike
+      * Monte Carlo
       * Strategy
     * Open Games
       * Freecell
