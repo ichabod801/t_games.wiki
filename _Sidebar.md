@@ -8,6 +8,7 @@
     * [[Craps]]
   * [[Original Game List]]
     * [[Chess]]
+    * [[Crescent]]
     * [[Global Thermonuclear War]]
     * [[Golf II]]
     * [[Mate]]
