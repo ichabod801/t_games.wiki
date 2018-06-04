@@ -9,3 +9,7 @@ With a central hub that's a loop, and three cycles looping from and back to the 
 1. No node in the graph may have more than three incoming and three outgoing edges.
 
 The second principle will need to be loosely adhered to so that there are node open for new games. Now, you could just link any new node to and from two old nodes, and maintain the first principle. However, I think it would be better to expand on the cycle motif. Note that the third principle means that the nodes in the hub can have no more edges. So new games should come in groups forming a cycle from one current cycle to another current cycle.
+
+### Sparrowleaf
+
+There are five solitaire games in the Sparrowleaf project and two non-solitaire games. The solitaire games are 2-1-2 in the three solitaire sub-categories. If we do the solitaire games within category, Crescent -> Pyramids -> Liar's Dice -> Spider -> Rummy -> Monte Carlo -> Quadrille seems like a good cycle. Having the cycle go from Crazy Eights to Yacht also works well. Rummy to Cribbage and Craps to Monte Carlo should round it out.
