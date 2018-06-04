@@ -7,6 +7,7 @@
   * [[Current Game List]]
     * [[Craps]]
   * [[Original Game List]]
+    * [[Adventure]]
     * [[Chess]]
     * [[Crescent]]
     * [[Global Thermonuclear War]]
