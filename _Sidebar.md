@@ -3,7 +3,6 @@
 * Game Objects
   * [[Flags]]
   * [[Programming Games]]
-  * [[Solitaire Checkers]]
 * Games
   * [[Current Game List]]
     * [[Craps]]
