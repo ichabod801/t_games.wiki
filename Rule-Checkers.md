@@ -1,0 +1,11 @@
+In the original incarnation of `solitaire_game.py`, back when it was an independent program, it used multi-classing to handle game specific rules. These rules are often shared across games, so there are obvious opportunities for code reuse. Each class would have a method for the rule it checked, and the rule checking was passed up the MRO chain using super.
+
+Some people thought this was an odd way to do it, and it did have its disadvantages. For t_games the rule checking is assigned to functions. Each game class defines it's own lists of checker functions for different moves the player could make, and these functions are checked in a simple loop when needed. (Note that this includes the functions for dealing the initial card setup).
+
+The obvious way to organize these functions (to me) was two fold. If the function was unique to a particular game, it would go in the module for that game. If the function was shared by two or more games, it would go into `solitaire_game.py` for common access.
+
+The problem I ran into with this organization was writing new solitaire games, and trying to remember if a function I needed had already be written somewhere. This required searching all of the solitaire game files. One of the major ideas of t_games is that you can just subclass the game classes, put the code in a t_games sub-folder, and it will be dynamically found and put into the game menu. This organization problem would be even worse for new coders who weren't familiar with all the different games that have been coded.
+
+My first thought was to put them all into `solitaire_game.py`, but that file was already on the large side (even without the rule checking functions, its 1,100 lines. So I made a second file called `rule_checkers.py` that contains all of the functions. It is * imported (the only one in the system) into `solitaire_game.py`, so all the code necessary for a solitaire game is available with one import. The full list of functions and what they check for is maintained in the doc string for the rule_checkers module.
+
+More information about the rule checking functions and how to use/design them is in the [[Programming Solitaire Games]] documentation.
