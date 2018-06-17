@@ -1,0 +1,1 @@
+For details on how the bots were (re)designed, see issue #63.
