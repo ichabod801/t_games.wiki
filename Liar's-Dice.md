@@ -1,1 +1,1 @@
-For details on how the bots were (re)designed, see issue #63.
+For details on how the bots were (re)designed, see issue [#63](https://github.com/ichabod801/t_games/issues/63).
