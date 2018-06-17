@@ -14,11 +14,13 @@ This is the list of games implemented in the latest release of t_games, with cat
       * Forty Thieves
       * Klondike
       * Monte Carlo
+      * Quadrille
       * Strategy
     * Open Games
       * Freecell
 * Dice Games
   * Pig
+  * [[Liar's Dice]]
   * Solitaire Dice
   * Yacht
 * Gambling Games
