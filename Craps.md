@@ -128,3 +128,5 @@ That doesn't seem to add anything. It also pushes the diagram to 28 lines as opp
         +----------------+
         | [ F] [()] [ T] |
         +----------------+
+
+I just realized the bets won't work out for all bet types. I could see how to do a row bet, a street bet, and a horizontal pair, but how about a vertical pair or a corner bet? And you would have to use the spaces to show those bets, and it could easily get clogged. I think with different symbols you could do it, but the overlapping of the symbols would be a problem.
