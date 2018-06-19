@@ -26,9 +26,11 @@ The principles of QED are as follows:
 
 ## GitHub Implementation
 
-The phase's boxboard is done as a project. Forest phases will be named like forests, and tree phases will be named like Ents. As each of the five parts of the QED process are completed, the boxboard for the phase is updated. Having all five phases (plus the featured list and the deployed list) on GitHub is somewhat unwieldy. I am experimenting with combining user testing and interface review into a Codebox column, and code review and documentation check into a Docbox column.
+The phase's boxboard is done as a project. Forest phases will be named like forests, and tree phases will be named like Ents. The boxboard on on GitHub is a bit condensed. The columns/boxes are Features (planned), Blackbox (in development), Codebox (User Testing and Interface Review), Docbox (Code and Documentation Reviews), and Deployed (merged into master).
 
-Each feature gets its own dev branch off of master for the development, and then a qual branch off of the dev branch. All testing is done in the qual branch, all fixing done based on testing are done in the dev branch. The dev branch is repeatedly merged back into the qual branch until the feature passes the qualitybox. Then the quality branch is merged into the master branch.
+Each feature has a root issue which is tracked on the boxboard/project. Features may have sub-issues to organize out specific problems being worked on for that issue. This helps organize the information about the issue. Any sub-issue should a have #N link back to the parent/root issue in the primary comment describing the issue. Sub-issues can have sub-issues of their own, each level referring back to its parent issue. All sub-issues below a root issue should have a milestone with the same name as the project of the root issue.
+
+Each feature gets its own dev branch off of master for the development, and then a qual branch off of the dev branch. All testing is done in the qual branch, all fixing done based on testing are done in the dev branch. The dev branch is repeatedly merged back into the qual branch until the feature passes the qualitybox. Then the quality branch is merged into the master branch. Note that automated tests such as unit tests may be written in the qual branch.
 
 The Dodona project contains issues that have been identified but are being held for later phases. It is named after the oracle of the Whispering Oak of Dodona.
 
