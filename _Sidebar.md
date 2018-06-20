@@ -8,6 +8,7 @@
 * Games
   * [[Current Game List]]
     * [[Craps]]
+    * [[Liar's Dice]]
   * [[Original Game List]]
     * [[Adventure]]
     * [[Chess]]
