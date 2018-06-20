@@ -31,7 +31,7 @@ This is the original list of games (sort of) that I had planned to make for the 
 * dice
   * jeopardy: *Pig*, Zip
   * category: *Yacht*, Poker Dice
-  * liar: Dudo, Liar's Dice
+  * liar: Dudo, *[[Liar's Dice]]*
   * other: *Solitaire Dice*, [[Mate]]
 * gambling
   * dice: *[[Craps]]*, Mexico
