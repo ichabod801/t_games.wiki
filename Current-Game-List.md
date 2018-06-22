@@ -14,6 +14,7 @@ This is the list of games implemented in the latest release of t_games, with cat
       * Forty Thieves
       * Klondike
       * Monte Carlo
+      * Pyramid
       * Quadrille
       * Strategy
     * Open Games
