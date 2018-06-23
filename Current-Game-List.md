@@ -18,6 +18,7 @@ This is the list of games implemented in the latest release of t_games, with cat
       * Quadrille
       * Strategy
     * Open Games
+      * Bisley
       * Freecell
 * Dice Games
   * Pig
