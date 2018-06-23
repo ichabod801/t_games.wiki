@@ -8,7 +8,7 @@ This is the original list of games (sort of) that I had planned to make for the 
   * solitaire
     * open
       * sorters: [[Crescent]], Black Hole
-      * builders: *[[Bisley]]*, Beleagured Castle, *Free Cell*
+      * builders: *Bisley*, Beleagured Castle, *Free Cell*
       * other: The Pyramids, Nestor
 * card
   * solitaire
