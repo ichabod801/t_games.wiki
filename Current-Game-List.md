@@ -16,7 +16,9 @@ This is the list of games implemented in the latest release of t_games, with cat
       * Monte Carlo
       * Pyramid
       * Quadrille
+    * Hybrid Games
       * Strategy
+      * Spider
     * Open Games
       * Bisley
       * Freecell
