@@ -13,3 +13,7 @@ The second principle will need to be loosely adhered to so that there are node o
 ### Sparrowleaf
 
 There are five solitaire games in the Sparrowleaf project and two non-solitaire games. The solitaire games are 2-1-2 in the three solitaire sub-categories. If we do the solitaire games within category, Crescent -> Pyramids -> Liar's Dice -> Spider -> Rummy -> Monte Carlo -> Quadrille seems like a good cycle. Having the cycle go from Crazy Eights to Yacht also works well. Rummy to Cribbage and Craps to Monte Carlo should round it out.
+
+#### Update
+
+I didn't have time to do Rummy, Crescent turned out to be a bad idea, Pyramids got replaced with Pyramid, and Bisley took Crescent's place. The solitaire games are now 3-1-1 in the three solitaire sub-categories. So I'm thinking Spider -> Bisley -> Liar's Dice -> Pyramid -> Monte Carlo -> Quadrille. Still Crazy Eights to Yacht. I would like to have a series through the solitaire sub-categories, and Craps -> Monte Carlo still sounds like a good idea.
