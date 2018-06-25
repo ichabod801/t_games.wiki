@@ -14,7 +14,7 @@ This is the original list of games (sort of) that I had planned to make for the 
   * solitaire
     * hybrid
       * sorters: Interregnum, Labyrinth, *Strategy*
-      * builders: Martha, La Belle Lucie, Spider
+      * builders: Martha, La Belle Lucie, *Spider*
 * card
   * solitaire
     * closed
