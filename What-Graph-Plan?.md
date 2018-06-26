@@ -16,4 +16,6 @@ There are five solitaire games in the Sparrowleaf project and two non-solitaire 
 
 #### Update
 
-I didn't have time to do Rummy, Crescent turned out to be a bad idea, Pyramids got replaced with Pyramid, and Bisley took Crescent's place. The solitaire games are now 3-1-1 in the three solitaire sub-categories. So I'm thinking Spider -> Bisley -> Liar's Dice -> Pyramid -> Monte Carlo -> Quadrille. Still Crazy Eights to Yacht. I would like to have a series through the solitaire sub-categories, and Craps -> Monte Carlo still sounds like a good idea.
+I didn't have time to do Rummy, Crescent turned out to be a bad idea, Pyramids got replaced with Pyramid, and Bisley took Crescent's place. The solitaire games are now 3-1-1 in the three solitaire sub-categories. So I'm thinking Spider -> Bisley -> Liar's Dice -> Pyramid -> Monte Carlo -> Quadrille. Still Crazy Eights to Yacht. I would like to have a series through the solitaire sub-categories, and Craps -> Monte Carlo still sounds like a good idea. Liar's Dice to Backgammon seems good as well.
+
+It appears we don't have any solitaire to solitaire links. I'm thinking Pyramid -> Spider -> Freecell and Bisley -> Strategy -> Monte Carlo. Actually, reverse the order of those. That would give Freecell three incoming and one outgoing.
