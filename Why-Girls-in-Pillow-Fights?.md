@@ -10,6 +10,7 @@ Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
 Craps | Crazy Eights | next roll is an eight
 Craps | Monte Carlo | *Randomize the tableau*
+Crazy Eights | Spider | Can play any card, has no effect on the current suit.
 Crazy Eights | Strategy | can match one lower or higher in rank
 Cribbage | Backgammon | pairs score four points for one round
 Cribbage | Craps | discard a card and get a new one
