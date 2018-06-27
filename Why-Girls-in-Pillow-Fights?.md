@@ -5,6 +5,7 @@ Battleships | Canfield | free random hit
 Battleships | Pig | bonus shot if you get a hit
 Battleships | Hunt the Wumpus | learn the location of a specific ship type
 Blackjack | Ninety-Nine | the dealer can't draw
+Bisley | Liar's Dice | Randomize any one tableau pile.
 Canfield | Blackjack | build a jack on any thing
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
@@ -27,6 +28,7 @@ Hunt the Wumpus | Hangman | learn where the nearest pit is
 Klondike | Battleships | move one down card to the top of the waste
 Klondike | Hangman | move any one jack to the top of the waste
 Klondike | Solitaire Dice | place one card from the waste at the end of the waste
+Liar's Dice | Pyramid | If you any dice in your next roll sum to 13, you get an extra token.
 Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
 Ninety-Nine | yacht | gain a token
@@ -49,6 +51,7 @@ Game | Confusion
 Backgammon | I'm sorry, I didn't catch that.
 Battleships | Gesundheit
 Blackjack | ValueError: gipf
+Bisley | Non sequitur, one-love.
 Canfield | I'm sorry, I don't speak Flemish.
 Connect Four | Yeah, just go two blocks up and take a right. You can't miss it.
 Craps | Look, I only speak two languages: English and Bad English.
@@ -58,6 +61,7 @@ Freecell | There are no valid moves for the gipf of spades.
 Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
 Klondike | My hovercraft is full of eels.
+Liar's Dice | You believe that old wive's tale?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
 Roulette | That bet is not available on this layout.
@@ -67,9 +71,5 @@ Spider | Only the spider crawls the web.
 Strategy | That does not compute.
 Wumpus | You're hunting a wumpus, not a gipf.
 Yacht | No hablo Ingles.
-
-Unused confusions:
-
-* Non sequitur, one-love.
 
 [[What Graph Plan?]]
