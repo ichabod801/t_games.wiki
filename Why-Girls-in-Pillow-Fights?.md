@@ -37,6 +37,7 @@ Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
 Pyramid | Monte Carlo | Shift all cards to the left (visually).
+Quadrille | Yacht | Add another pass through the deck.
 Rock-Paper-Scissors | Forty Thieves | loss counts as draw
 Roulette | Blackjack | the next spin will be black
 Roulette | Connect Four | make a corner bet, one of them will win at 4:1
@@ -68,6 +69,7 @@ Monte Carlo | But reality is just a simulation, so does gipfing really matter?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
 Pyramid | No, it's Giza. Gee-zah.
+Quadrille | I don't know that dance.
 Roulette | That bet is not available on this layout.
 RPS | No thank you.
 Solitaire Dice | I don't understand.
