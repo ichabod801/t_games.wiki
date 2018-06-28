@@ -6,6 +6,7 @@ Battleships | Pig | bonus shot if you get a hit
 Battleships | Hunt the Wumpus | learn the location of a specific ship type
 Blackjack | Ninety-Nine | the dealer can't draw
 Bisley | Liar's Dice | Randomize any one tableau pile.
+Bisley | Strategy | Lane one stack.
 Canfield | Blackjack | build a jack on any thing
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
