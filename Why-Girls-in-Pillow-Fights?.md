@@ -28,6 +28,7 @@ Klondike | Battleships | move one down card to the top of the waste
 Klondike | Hangman | move any one jack to the top of the waste
 Klondike | Solitaire Dice | place one card from the waste at the end of the waste
 Liar's Dice | Pyramid | If you any dice in your next roll sum to 13, you get an extra token.
+Liar's Dice | Backgammon | If you have a pair, you get another reroll.
 Monte Carlo | Craps | Randomize the tableau.
 Monte Carlo | Quadrille | Match a non-adjacent pair.
 Ninety-Nine | Blackjack | pass without losing a token
@@ -37,6 +38,7 @@ Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
 Pyramid | Monte Carlo | Shift all cards to the left (visually).
+Pyramid | Spider | Deal a new row on the tableau.
 Quadrille | Yacht | Add another pass through the deck.
 Rock-Paper-Scissors | Forty Thieves | loss counts as draw
 Roulette | Blackjack | the next spin will be black
@@ -44,6 +46,7 @@ Roulette | Connect Four | make a corner bet, one of them will win at 4:1
 Roulette | Klondike | the next spin will be a multiple of 7
 Solitaire Dice | Freecell | free ride
 Spider | Bisley | Build up or down once.
+Spider | Freecell | Build regardless of suit once.
 Strategy | Roulette | switch two adjacent cards in a pile
 Yacht | Rock-Paper-Scissors | change one die to a 3
 
