@@ -10,7 +10,6 @@ Canfield | Blackjack | build a jack on any thing
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
 Craps | Crazy Eights | next roll is an eight
-Craps | Monte Carlo | *Randomize the tableau*
 Crazy Eights | Spider | Can play any card, has no effect on the current suit.
 Crazy Eights | Strategy | can match one lower or higher in rank
 Cribbage | Backgammon | pairs score four points for one round
@@ -29,6 +28,7 @@ Klondike | Battleships | move one down card to the top of the waste
 Klondike | Hangman | move any one jack to the top of the waste
 Klondike | Solitaire Dice | place one card from the waste at the end of the waste
 Liar's Dice | Pyramid | If you any dice in your next roll sum to 13, you get an extra token.
+Monte Carlo | Craps | Randomize the tableau.
 Monte Carlo | Quadrille | Match a non-adjacent pair.
 Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
