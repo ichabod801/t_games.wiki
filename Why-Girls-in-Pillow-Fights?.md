@@ -29,6 +29,7 @@ Klondike | Battleships | move one down card to the top of the waste
 Klondike | Hangman | move any one jack to the top of the waste
 Klondike | Solitaire Dice | place one card from the waste at the end of the waste
 Liar's Dice | Pyramid | If you any dice in your next roll sum to 13, you get an extra token.
+Monte Carlo | Quadrille | Match a non-adjacent pair.
 Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
 Ninety-Nine | yacht | gain a token
@@ -63,6 +64,7 @@ Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
 Klondike | My hovercraft is full of eels.
 Liar's Dice | You believe that old wive's tale?
+Monte Carlo | But reality is just a simulation, so does gipfing really matter?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
 Pyramid | No, it's Giza. Gee-zah.
