@@ -39,7 +39,7 @@ Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
 Pyramid | Monte Carlo | Shift all cards to the left (visually).
-Pyramid | Spider | Deal a new row on the tableau.
+Pyramid | Spider | Remove any unblocked cards on the pyramid.
 Quadrille | Yacht | Add another pass through the deck.
 Rock-Paper-Scissors | Forty Thieves | loss counts as draw
 Roulette | Blackjack | the next spin will be black
