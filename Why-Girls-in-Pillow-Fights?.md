@@ -46,10 +46,11 @@ Roulette | Blackjack | the next spin will be black
 Roulette | Connect Four | make a corner bet, one of them will win at 4:1
 Roulette | Klondike | the next spin will be a multiple of 7
 Solitaire Dice | Freecell | free ride
-Spider | Bisley | Build up or down once.
-Spider | Freecell | Build regardless of suit once.
-Strategy | Roulette | switch two adjacent cards in a pile
-Yacht | Rock-Paper-Scissors | change one die to a 3
+Spider | Bisley | Build up or down in rank once.
+Spider | Freecell | Move a stack regardless of suit once.
+Strategy | Monte Carlo | Reverse one tableau pile.
+Strategy | Roulette | Switch two adjacent cards in a pile.
+Yacht | Rock-Paper-Scissors | Change one die to a 3.
 
 Italicized moves are not coded yet.
 
@@ -57,8 +58,8 @@ Game | Confusion
 ---- | ---------
 Backgammon | I'm sorry, I didn't catch that.
 Battleships | Gesundheit
-Blackjack | ValueError: gipf
 Bisley | Non sequitur, one-love.
+Blackjack | ValueError: gipf
 Canfield | I'm sorry, I don't speak Flemish.
 Connect Four | Yeah, just go two blocks up and take a right. You can't miss it.
 Craps | Look, I only speak two languages: English and Bad English.
@@ -68,7 +69,7 @@ Freecell | There are no valid moves for the gipf of spades.
 Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
 Klondike | My hovercraft is full of eels.
-Liar's Dice | You believe that old wive's tale?
+Liar's Dice | You believe that old wives' tale?
 Monte Carlo | But reality is just a simulation, so does gipfing really matter?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Pig | Say what?
