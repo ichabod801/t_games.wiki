@@ -44,6 +44,8 @@ If you want to provide additional help text beyond the rules and help for the co
 
 If a user types in the help command with no topic provided, the contents of `help_text['help']` are displayed. You don't need to provide this yourself. The help_text method inherits values from parent classes, and the Game class provides default general help text. Note that after any text in `help_text['help']`, a list of available help topics is provided.
 
+All keys for help_text should be lower case, as do_help will lower case any input before checking the attribute. All values for help_text should start with a blank line, to conform with the output standards.
+
 ### Methods
 
 You will need to override the player_action and game_over methods to make your game work. In most cases, you will want to override set_up as well. If you game has options that can be set before play, you will need to override the set_options method. You may also want to create do_foo methods, and override the default method.
