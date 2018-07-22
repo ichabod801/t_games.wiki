@@ -36,7 +36,7 @@ Always use underscores between words in constant, function, variable, and packag
 
 ## Docstrings
 
-[PEP 257](https://www.python.org/dev/peps/pep-0257/) is used except as specified here.
+[PEP 257](https://www.python.org/dev/peps/pep-0257/) is used except as specified here. Note that docstrings for do_foo methods are used for help text, and follow different conventions (see [[Programming Games]] for details)
 
 Docstrings should have the starting and ending """ characters on their own lines. The exception is docstrings with only one line of text, which should have the starting and ending """ characters on the same line.
 
