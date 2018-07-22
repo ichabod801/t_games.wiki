@@ -40,15 +40,15 @@ The num_options attribute should reflect the number of settable options. It defa
 
 #### Help
 
-If you want to provide additional help text beyond the rules it would go in the help class attribute. This is not common, but you can make use of it if you want.
+If you want to provide additional help text beyond the rules and help for the commands, it would go in the help_text class attribute. The help_text class attribute is a dictionary of help text keyed to help categories. If the user types 'help foo', whatever text is in `self.help['foo']` is displayed. Note that the help_text attribute take precedence over any help text provided in the docstring of a do_foo method.
 
-The help class attribute is a dictionary of help text keyed to help categories. If the user types 'help foo', whatever text is in `self.help['foo']` is displayed.
+If a user types in the help command with no topic provided, the contents of `help_text['help']` are displayed. You don't need to provide this yourself. The help_text method inherits values from parent classes, and the Game class provides default general help text. Note that after any text in `help_text['help']`, a list of available help topics is provided.
 
 ### Methods
 
 You will need to override the player_action and game_over methods to make your game work. In most cases, you will want to override set_up as well. If you game has options that can be set before play, you will need to override the set_options method. You may also want to create do_foo methods, and override the default method.
 
-The way the program flows through these methods is as follows: When the game class is initialized, the set_options method is called to define the options, and the handle_options method is called to process any options given from the interface, and to give the user a chance to enter in the options if they were not provided through the interface. Then the play method is called, which calls the set_up method. This sets up the game, initializing any game components. Most importantly, this is where the list of players is set up. Then the players are rotated through, calling player_action for each one in turn. This is where the player move is obtained and processed. The player_action may (and should) call handle_cmd to process any commands with a do_foo method, or the default method if the command is not recognized. Note that player_action is called repeatedly until it returns False. Then game_over is called, and if it returns False, player_action is called for the next player in order. If game_over returns True, the game is over and results are returned from the play method to the interface. The interface will then ask if the user wants to play the same game again. If they do, play is called again, calling set_up again and cycling through player_action again. Note that handle_options is not called again at that point. So things that can be set and used over several plays of the game should be processed in handle_options, but things that need to be reset every time the game is played should be handled in set_up.
+The way the program flows through these methods is as follows: When the game class is initialized, the set_options method is called to define the options, and the handle_options method is called to process any options given from the interface, and to give the user a chance to enter in the options if they were not provided through the interface. Then the play method is called, which calls the set_up method. This sets up the game, initializing any game components. Most importantly, this is where the list of players is set up. Then the players are rotated through, calling player_action for each one in turn. This is where the player move is obtained and processed. The player_action may (and should) call handle_cmd to process any commands that has a do_foo method, or the default method if the command is not recognized. Note that player_action is called repeatedly until it returns False. Then game_over is called, and if it returns False, player_action is called for the next player in order. If game_over returns True, the game is over and results are returned from the play method to the interface. The interface will then ask if the user wants to play the same game again. If they do, play is called again, calling set_up again and cycling through player_action again. Note that handle_options is not called again at that point. So things that can be set and used over several plays of the game should be processed in handle_options, but things that need to be reset every time the game is played should be handled in set_up.
 
 When interacting with players, you should use the player.ask method in place of the input function, and the player.tell method in place of the print function. There are interface features in those methods that will be lost if you use plain input or print. When designing computer players (bots), you should use the ask and tell methods and the same prompts/text as the human player gets to determine where the bot is in the game sequence. Note that bots have a game method, which provides direct access to the game class instance. This will allow them to access the computer implementations of the scores and board and other game features for making decisions.
 
@@ -92,6 +92,16 @@ If raw_options.lower() == 'none', the default options will be applied. If raw_op
 
 If you do override handle_options, and the player changes the options, either from the interface or by answering questions, you need to adjust the flags attribute of the game. You should do 'self.flags |= 1' to indicate that options were changed for the game.
 
+#### do_foo
+
+Any method that starts with do + underscore represents a command the player can enter, and processes that command. For example, the do_foo method would process the 'foo' command. Collectively these methods are called do_foo methods. The handle_cmd method takes player input, and checks the first word in it. If there is a do_foo method matching that word, that command is called with the rest of the input text as arguments to the command. If there is no relevant command (no matching do_foo method), the full input text is passed to the do the default method.
+
+The return value of a do_foo method should the return value of player_action. That is, when you call handle_cmd from your player_action method, it should be called as 'return handle_cmd'. So the do_foo method should return True if the command ends the player's turn, and False if the player's turn should continue.
+
+The docstring of a do_foo method is the help text for that command. If the player types 'help foo', it will be displayed. This is taken care of by the do_help method, and only works when player input is processed through handle_cmd. The do_help method assumes that the docstring starts with a blank line and ends with a blank line, so all do_foo docstrings should be multi-line strings, even if they only have one line of text.
+
+The docstring should start with a one sentence description of the command, aimed at the player. This should be followed by any aliases for the command from the aliases class attribute, separated by commas and in parentheses. Then if there is any further explanation of the command, it should follow the first line after a blank line.
+
 #### do_gipf
 
 Gipf is the first game in a series by Kris Burm. In that series of games you have potential moves. If you make a potential move, your opponent can challenge the move. The challenge is decided by playing one of the other games in the series.
@@ -101,6 +111,12 @@ That concept has been brought into the tgames system as the gipf command. For ea
 You can program this into your games if you want. There is a gipf_check method of the game class that is useful for adding gipf to your game. You pass it the arguments of the gipf command (the arguments parameter of do_gipf), and a tuple of names of games that can be gipfed to. It will handle finding the game based on names or aliases, running the game, and setting the flags attributes of both games. It will return which game was played (using the same name or alias you provided as a parameter) and how many player-to-player losses there were. Then you determine which game they chose and whether or not they won, and if they won a valid game let them make a special move.
 
 Note that if they don't choose a valid game, you should give a non-sequitor or confused response to the user. The exact response should be unique to your game.
+
+#### help_foo
+
+A help_foo method is an alternate way to provide help for a do_foo method. If there is a help_foo method matching a do_foo method, it will be called instead of displaying the docstring of the do_foo method. Note that the help_foo method is called, its docstring is not used. This allows you to provide dynamic help based on the current game state. While a help_foo method takes precedence over the docstring of the corresponding do_foo method, it is not used if 'foo' is in the help_text class attribute.
+
+You can provide a help_foo method even if there is no do_foo method, to provide dynamic help topics beyond the available commands.
 
 #### set_options
 
