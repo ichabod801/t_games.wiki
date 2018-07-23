@@ -22,6 +22,8 @@ There should be **double blank lines** between sections within a module (imports
 
 Do not use blank lines to indicate **logical sections within functions**. Use comments.
 
+**Comments for attributes** may be noun phrases instead of complete sentences, if they are not callable.
+
 Use single quotes for **string literals**, unless the string contains single quotes or are multi-line strings.
 
 Use one space around all **binary operators**.
