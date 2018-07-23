@@ -66,7 +66,7 @@ In general, items in docstring lists should be alphabetical, with dunders before
 * `__init__` always comes first in the Overridden Methods list.
 * Except for `__init__`, which comes first, all methods should be in alphabetical order whether they are overridden or not. Dunders come before non-dunders.
 
-The docstring for the `__repr__` method is always """Computer readable text representation. (str)""". The docstring for the `__str__` method is always """Human readable text representation. (str)"""
+The docstring for the `__repr__` method is always """Generate a computer readable text representation. (str)""". The docstring for the `__str__` method is always """Generate a human readable text representation. (str)"""
 
 ## Test Code
 
