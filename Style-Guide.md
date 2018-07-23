@@ -70,6 +70,8 @@ In general, items in docstring lists should be alphabetical, with dunders before
 
 The docstring for the `__repr__` method is always """Generate a computer readable text representation. (str)""". The docstring for the `__str__` method is always """Generate a human readable text representation. (str)"""
 
+Do not use **attribute docstrings** for class attributes or constants. Class attributes and constants do not need comments unless there was something hard or tricky to get them to work right.
+
 ## Test Code
 
 Methods in sub-classes of unittest.TestCase should use mixedCase for names, to match the setUp and tearDown methods.
