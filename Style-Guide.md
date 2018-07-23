@@ -16,6 +16,8 @@ Maximum **line length** is 108 characters. Maximum line length for docstrings is
 
 There should be **double blank lines** between sections within a module (imports, constants, classes, functions) and between classes and functions (but not methods within a class).
 
+**Trailing white space** is okay within docstrings for blocks of text. This can make it easier to redo the text wrapping of those blocks of text when they need to be updated.
+
 **Line continuations** for class and def statements have normal four space indentation. Note that this does cause confusion with the associated code block, as class and def statements will always be followed by a docstring. Other line continuations should be avoided by using multiple lines instead of continued lines.
 
 Do not use blank lines to indicate **logical sections within functions**. Use comments.
