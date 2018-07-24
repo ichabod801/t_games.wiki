@@ -1,0 +1,3 @@
+I have downloaded the original BASIC code for the Oregon Trail game. I figured if I added that to the starting games, then I could have an Adventure Games category with Hunt the Wumpus. Then the root menu of the interface would have A for Adventure, B for Board, C for Card, and D for Dice.
+
+Another idea I had, which would work with the first idea, is to have a game called Quest for the Grail (rhyme and meter match Oregon Trail) based off Monty Python and the Holy Grail.
