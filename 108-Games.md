@@ -16,7 +16,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
   * cards: poker, acey ducey
   * other: horse races (bit races?).
 * other
-  * simulation: santa paravia, oregon trail, basket ball (robot wars?), lunar/lem/rocket (101)
+  * simulation: santa paravia, [[Oregon Trail]], basket ball (robot wars?), lunar/lem/rocket (101)
 * other
   * rouge-like: rogue
 * other
