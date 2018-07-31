@@ -11,7 +11,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
 * card
   * matching: memory
   * shedding: psychotic eights (crazy eights with random options, but 8s do something)
-  * solitaire: strategy, terrace, bouquet
+  * solitaire: strategy, terrace, bouquet, thoughtful (see issue #126).
 * gambling
   * cards: poker, acey ducey
   * other: horse races (bit races?).
