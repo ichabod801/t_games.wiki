@@ -30,7 +30,7 @@ When writing **English**, use the most recent AP Stylebook. Aim for high school 
 
 **Game names** in comments and other documentation should always be capitalized.
 
-**Every game** needs a `__repr__`. It should return a string such that eval(repr(obj)) == obj. If this is not possible, or if the length of that string will average over 35 characters, instead give a debugging text representation. The debugging text representation should be of the form '<ClassName [info]>' where [info] is replace with any information that would be useful while deugging.
+**Every game** needs a `__repr__`. It should return a string such that eval(repr(obj)) == obj (or at least equivalent, if not actually ==). If this is not possible, or if the length of that string will average over 35 characters, instead give a debugging text representation. The debugging text representation should be of the form '<ClassName [info]>' where [info] is replace with any information that would be useful while deugging.
 
 ### Naming Conventions
 
