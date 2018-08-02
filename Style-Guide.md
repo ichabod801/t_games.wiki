@@ -30,6 +30,8 @@ When writing **English**, use the most recent AP Stylebook. Aim for high school 
 
 **Game names** in comments and other documentation should always be capitalized.
 
+**Every game** needs a `__repr__`. It should return a string such that eval(repr(obj)) == obj. If this is not possible, or if the length of that string will average over 35 characters, instead give a debugging text representation. The debugging text representation should be of the form '<ClassName [info]>' where [info] is replace with any information that would be useful while deugging.
+
 ### Naming Conventions
 
 Never use singly letter variable names except for standard math variables in a math context. Even if you are never going to use the looping variable, you are looping over something. Name the looping variable over what you are looping over. If you just can't think of anything, name your variable dummy.
@@ -66,7 +68,7 @@ In general, items in docstring lists should be alphabetical, with dunders before
 * `__init__` always comes first in the Overridden Methods list.
 * Except for `__init__`, which comes first, all methods should be in alphabetical order whether they are overridden or not. Dunders come before non-dunders.
 
-The docstring for the `__repr__` method is always """Generate a computer readable text representation. (str)""". The docstring for the `__str__` method is always """Generate a human readable text representation. (str)"""
+The docstring for the `__repr__` method is """Generate a computer readable text representation. (str)""" if eval(repr(obj)) == obj, and is """Generate a debugging text representation. (str)""" otherwise. The docstring for the `__str__` method is always """Generate a human readable text representation. (str)"""
 
 Do not use **attribute docstrings** for class attributes or constants. Class attributes and constants do not need comments unless there was something hard or tricky to get them to work right.
 
