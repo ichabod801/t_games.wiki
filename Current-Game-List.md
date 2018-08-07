@@ -30,7 +30,7 @@ This is the list of games implemented in the latest release of t_games, with cat
 * Gambling Games
   * Blackjack
   * [[Craps]]
-  * Roulette
+  * [[Roulette]]
 * Other Games
   * Hamurabi
   * Hangman
