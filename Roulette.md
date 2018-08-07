@@ -1,0 +1,1 @@
+I like the idea of an outside complete bet, that makes all of the outside bets on a number. So a bet on 18 would bet even, red, high, third column, and second dozen.
