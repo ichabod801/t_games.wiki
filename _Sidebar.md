@@ -6,6 +6,7 @@
   * [[Programming Games]]
   * [[Programming Solitaire Games]]
     * [[Rule Checkers]]
+  * [[Requirements for t_games Games]]
 * Games
   * [[Current Game List]]
     * [[Craps]]
