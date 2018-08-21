@@ -2,8 +2,9 @@
   * [[Style Guide]]
 * Game Objects
   * [[Flags]]
+  * [[A Simple Game]]
   * [[Programming Games]]
-  * Programming Solitaire Games
+  * [[Programming Solitaire Games]]
     * [[Rule Checkers]]
 * Games
   * [[Current Game List]]
