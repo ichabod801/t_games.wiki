@@ -29,3 +29,8 @@ Writing a game that works with t_games is one thing. But if you want to write a 
 * The blank line requirements apply between the game and other parts of the interface as well. Note that the interface and the current games work by putting blank lines before lines of text. If your code does the same, it will be easier to integrate it with the rest of the interface.
 * Plurals should be used correctly. Never turn over one cards. Neither shalt thou turn over two card.
 * At the end of the game there must be output making it clear how well the player did in the game. At least what rank they finished in.
+
+## Testing
+
+* The basic game should work out of the box. Detailed play testing can be done later.
+* Unit test where you can, especially if you have a method that makes calculations.
