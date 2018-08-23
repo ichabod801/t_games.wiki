@@ -76,9 +76,13 @@ Do not use **attribute docstrings** for class attributes or constants. Class att
 
 Methods in sub-classes of unittest.TestCase should use mixedCase for names, to match the setUp and tearDown methods.
 
-Docstrings in TestCase sub-classes should be single line for the class and the methods. The class docstring should indicate that the class is a sub-class of TestCase, but the method docstrings should not indicate a return type. The setUp and tearDown methods should not have docstrings. Other methods should have methods that make the error and verbose output intelligible.
+Docstrings in TestCase sub-classes should be single line for the class and the methods. The class docstring should indicate that the class is a sub-class of TestCase, but the method docstrings should not indicate a return type. The setUp and tearDown methods should not have docstrings. The test methods should have docstrings that make the error and verbose output intelligible. Other non-test methods, non-TestCase classes, and functions should have docstrings as specified above.
 
 Names for test cases should follow a ObjectMethodTypeTest naming structure. If all the tests for a method fit in one test case, the type portion should be dropped. Test cases for functions should drop the method portion.
+
+## Commit Messages
+
+The first line of each commit message should be no more than 70 characters long, should start with 'Issue #XXX: ', where XXX is the (primary) issue being dealt with, and should include either the game class name or the name of the primary file being modified, along with a synopsis of what was done. Further lines should be no longer than 79 characters long, with a blank line after the first line and between paragraphs. If more than one issue is involved in the commit, the others should be mentioned with #YYY markdown links in the later lines of the commit messages.
 
 ## Other
 
