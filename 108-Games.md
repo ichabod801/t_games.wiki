@@ -25,9 +25,17 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
 * tile games: Dominoes, maj hong solitaire with characters (as graph of distribution to show heights).
 * unknown: three musketeer's (gamut of games), fencing (101 basic computer games), darts (101), nim (101), boggle, mille bornes, guess 2/3 the average
 
-unformed ideas: rubik's sudoku? (2d, 9x9 rubik's sytle puzzle). OS hacking. Wizardry? Stratego? Coder (themed board game, start in high school, have to get cards/points to graduate, then under grad, and grad school, and work. You can skip to work after any graduation, but winning is easier with more education, and work may send you back to school (obsolete card/space). Same track, but different card piles?). Gambling game with 60 options, so easy odds for 2, 3, 4, 5, 6, 10, 12, 15, and 30 groups of options. Have a crash result that doesn't payout for the house edge. Kind of like super roulette, but have another (mathematical? xor?) way of generating the number.
+## Unformed Ideas
 
-Other solitaire games: 
+* rubik's sudoku? (2d, 9x9 rubik's sytle puzzle).
+* OS hacking.
+* Wizardry?
+* Stratego?
+* Coder (themed board game, start in high school, have to get cards/points to graduate, then under grad, and grad school, and work. You can skip to work after any graduation, but winning is easier with more education, and work may send you back to school (obsolete card/space). Same track, but different card piles?).
+* Gambling game with 60 options, so easy odds for 2, 3, 4, 5, 6, 10, 12, 15, and 30 groups of options. Have a crash result that doesn't payout for the house edge. Kind of like super roulette, but have another (mathematical? xor?) way of generating the number.
+* A game who's name ends in 'Category', and the game looks just like the t_games menu. You have to navigate the menu and solve certain puzzles or games to get out.
+
+## Other Solitaire Games
 
 * Yukon, Poker, Baker's Dozen, Good Measure, Little Spider, Accordion [thespruce.com]
 * cruel, tripeaks [solitairecentral.com]
