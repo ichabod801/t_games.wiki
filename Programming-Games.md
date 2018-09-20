@@ -102,6 +102,8 @@ This method processes any options for the game based on the OptionSet defined in
 
 If you do override Game.handle_options without calling it through super, and the player changes the options, either from the interface or by answering questions, you need to adjust the flags attribute of the game. You should do 'self.flags |= 1' to indicate that options were changed for the game.
 
+If you don't override Game.handle_options without calling it (or you call self.option_set.handle_settings yourself) , note that if there are problems with the player provided options in self.raw_options, the player is asked if they want to continue. If they don't want to continue, the list attribute self.option_set.errors will contain what the problems were. That means you can use self.option_set.errors to tell if the player doesn't want to play the game. If they don't want to play, you don't have to do any further processing, and you certainly should bother the player with more questions. ConnectFour.handle_options uses this to avoid asking the player what symbol they want to play if they don't want to play the game because of bad option settings.
+
 #### do_foo
 
 Any method that starts with do + underscore represents a command the player can enter, and processes that command. For example, the do_bar method would process the 'bar' command. Collectively these methods are called do_foo methods. The handle_cmd method takes player input, and checks the first word in it. If there is a do_foo method matching that word, that command is called with the rest of the input text as arguments to the command. If there is no relevant command (no matching do_foo method), the full input text is passed to the do the default method.
