@@ -20,6 +20,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
 * other
   * rouge-like: rogue
 * other
+  * other: prisoner's dilemma (for bots/tournaments)
   * word: 20 questions
 * puzzles: Sliding puzzle, mastermind, math quiz, mine sweeper
 * tile games: Dominoes, maj hong solitaire with characters (as graph of distribution to show heights).
