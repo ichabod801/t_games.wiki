@@ -22,6 +22,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
 * other
   * other: prisoner's dilemma (for bots/tournaments)
   * word: 20 questions
+  * fight club: boxing game, name an attack, outcome result of stats/skills/opponent's attack. Graduate to project mayhem, homework assignments, each one a series of tasks with different choices of solutions, must choose best for your skills/stats.
 * puzzles: Sliding puzzle, mastermind, math quiz, mine sweeper
 * tile games: Dominoes, maj hong solitaire with characters (as graph of distribution to show heights).
 * unknown: three musketeer's (gamut of games), fencing (101 basic computer games), darts (101), nim (101), boggle, mille bornes, guess 2/3 the average
