@@ -20,4 +20,10 @@ I didn't have time to do Rummy, Crescent turned out to be a bad idea, Pyramids g
 
 It appears we don't have any solitaire to solitaire links. I'm thinking Pyramid -> Spider -> Freecell and Bisley -> Strategy -> Monte Carlo. Actually, reverse the order of those. That would give Freecell three incoming and one outgoing.
 
+### SuperGipf
+
+I should add a game that can gipf to any other game. That way, when people add their own games, and gipf them to a current game, the whole network is still fully connected.
+
+I could also have a game that any game could gipf to (maybe the same one? maybe Gipf?). Since every game couldn't be expected to program a special move for it, it would have to return that it was a random game that the origin game could gipf to. That is, if you do 'gipf gipf' from game A, which can normall gipf to game B or C, gipf would randomly return that it was B or C. This would have to be handled in Game.gipf_check.
+
 [[Why Girls in Pillow Fights?]]
