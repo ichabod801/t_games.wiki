@@ -191,7 +191,7 @@ You can also assign predefined sets of options, called option groups. To the use
 
 The design philosophy of t_games is that (when possible and sensible) variants to games should be defined as option groups. For example, Yacht provides different scoring options and a max-rolls option. These are then put into various option groups for the variants of Yacht, such as General and Cheerio. This allows the user to create a Yacht variant of their own without having to reprogram yacht_game.py, and still allows easy access to commonly played variants.
 
-### set_players
+#### set_players
 
 This method is used by the tournament method to reset the players for each match in a tournament. It takes a list of players and sets that as the game's players attribute. It sets the game's human attribute to the first player in the list. If the game has a bot attribute and two players, it sets the bot attribute to the second player. It also sets the game attribute of all the players to the game instance (self).
 
