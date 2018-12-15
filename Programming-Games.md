@@ -191,6 +191,12 @@ You can also assign predefined sets of options, called option groups. To the use
 
 The design philosophy of t_games is that (when possible and sensible) variants to games should be defined as option groups. For example, Yacht provides different scoring options and a max-rolls option. These are then put into various option groups for the variants of Yacht, such as General and Cheerio. This allows the user to create a Yacht variant of their own without having to reprogram yacht_game.py, and still allows easy access to commonly played variants.
 
+### set_players
+
+This method is used by the tournament method to reset the players for each match in a tournament. It takes a list of players and sets that as the game's players attribute. It sets the game's human attribute to the first player in the list. If the game has a bot attribute and two players, it sets the bot attribute to the second player. It also sets the game attribute of all the players to the game instance (self).
+
+Generally, you should use the game's players attribute to interact with the players. However, it is often convenient to have other attributes for interacting with specific players. Many of the original t_games games use a bot attribute in two player games for just this reason. If you are using some other attributes to get at specific attributes, you should override set_players to accommodate those attributes. Otherwise you will not be able to run tournaments properly. A good way to do that is to use super to call the original method to make sure it does everything necessary, and then set any specific attributes you are using.
+
 ## Bots
 
 If your game is not purely a solitaire game, you will need to create bots to play against. Bots are typically sub-classes of the Bot class in player.py, which is in turn a sub-class of Player through Nameless. You'll note from the Nameless class definition that Bots pick random names for themselves that are not already chosen by another player. You can provide an initial to force the first letter of the name. Some games do this so that it is possible to distinguish which strategy each bot is using. You are free to give your bots other names, but keep in mind that each player (bot or human) must have a unique name. This is necessary because the scores for the game are kept in a dictionary keyed to player name. Also note that your bot will be passed a taken_names parameter during standard option handling.
