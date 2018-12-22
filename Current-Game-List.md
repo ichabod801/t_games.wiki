@@ -1,5 +1,8 @@
 This is the list of games implemented in the latest release of t_games, with category hierarchy.
 
+* Adventure Games
+  * Oregon Trail
+  * Hunt the Wumpus
 * Board Games
   * Backgammon
   * Battleships
@@ -22,6 +25,7 @@ This is the list of games implemented in the latest release of t_games, with cat
     * Open Games
       * Bisley
       * Freecell
+      * Thoughtful Solitaire
 * Dice Games
   * Pig
   * [[Liar's Dice]]
@@ -34,5 +38,4 @@ This is the list of games implemented in the latest release of t_games, with cat
 * Other Games
   * Hamurabi
   * Hangman
-  * Hunt the Wumpus
   * Rock-Paper-Scissors
