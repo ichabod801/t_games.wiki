@@ -22,8 +22,10 @@ It appears we don't have any solitaire to solitaire links. I'm thinking Pyramid 
 
 ### SuperGipf
 
-I should add a game that can gipf to any other game. That way, when people add their own games, and gipf them to a current game, the whole network is still fully connected.
+Oregon Trail has been added as a super gipf game. It can gipf to any game, and any game can gipf to it. If a game gipfs to it, it gets returned a game that would be a legal gipf, so that every game doesn't have to have a special move for Oregon Trail. This allows games that are added to the system by users to automatically be part of the connected graph.
 
-I could also have a game that any game could gipf to (maybe the same one? maybe Gipf?). Since every game couldn't be expected to program a special move for it, it would have to return that it was a random game that the origin game could gipf to. That is, if you do 'gipf gipf' from game A, which can normall gipf to game B or C, gipf would randomly return that it was B or C. This would have to be handled in Game.gipf_check.
+### Willowbranch
+
+The cycle for the Willowbranch games is short: Solitaire Dice -> Gargantua -> Mate -> Yukon -> Klondike. That connects the That connects the Pig/Wumpus cycle to the Wumpus/Battleships cycle. Note that since Sparrowleaf connects the Wumpus/Battleships cycle to the Battleships/Pig cycle, the next set of games should connect the Battleships/Pig cycle to the Pig/Wumpus cycle. Then we can start connecting the cycles that started with the Sparrowleaf cycle.
 
 [[Why Girls in Pillow Fights?]]
