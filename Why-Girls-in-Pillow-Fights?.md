@@ -31,6 +31,7 @@ Klondike | Hangman | move any one jack to the top of the waste
 Klondike | Solitaire Dice | place one card from the waste at the end of the waste
 Liar's Dice | Pyramid | If you any dice in your next roll sum to 13, you get an extra token.
 Liar's Dice | Backgammon | If you have a pair, you get another reroll.
+Mate | Yukon | Use a pawn as a queen.
 Monte Carlo | Craps | Randomize the tableau.
 Monte Carlo | Quadrille | Match a non-adjacent pair.
 Ninety-Nine | Blackjack | pass without losing a token
@@ -73,6 +74,7 @@ Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
 Klondike | My hovercraft is full of eels.
 Liar's Dice | You believe that old wives' tale?
+Mate | That capture can only be done en passant.
 Monte Carlo | But reality is just a simulation, so does gipfing really matter?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Oregon Trail | Y'all'd have to ask the Pawnee 'bout that.
