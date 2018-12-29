@@ -73,6 +73,7 @@ Klondike | My hovercraft is full of eels.
 Liar's Dice | You believe that old wives' tale?
 Monte Carlo | But reality is just a simulation, so does gipfing really matter?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
+Oregon Trail | Y'all'd have to ask the Pawnee 'bout that.
 Pig | Say what?
 Pyramid | No, it's Giza. Gee-zah.
 Quadrille | I don't know that dance.
