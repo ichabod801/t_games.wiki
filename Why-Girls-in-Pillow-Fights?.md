@@ -46,6 +46,7 @@ Roulette | Blackjack | the next spin will be black
 Roulette | Connect Four | make a corner bet, one of them will win at 4:1
 Roulette | Klondike | the next spin will be a multiple of 7
 Solitaire Dice | Freecell | free ride
+Solitaire Dice | Gargantua | Change one number into a six.
 Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
