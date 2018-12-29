@@ -19,6 +19,7 @@ Cribbage | Crazy Eights | skip the next player's turn play phase
 Freecell | Hamurabi | put a free cell card on any tableau pile
 Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
+Gargantua | Mate | Turn all of the aces face up
 Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | Get a random correct letter for free.
@@ -67,6 +68,7 @@ Craps | Look, I only speak two languages: English and Bad English.
 Crazy Eights | I'm sorry, I quit gipfing for Lent.
 Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
 Freecell | There are no valid moves for the gipf of spades.
+Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates.
 Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
 Klondike | My hovercraft is full of eels.
