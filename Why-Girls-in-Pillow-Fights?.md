@@ -54,6 +54,7 @@ Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
 Strategy | Roulette | Switch two adjacent cards in a pile.
 Yacht | Rock-Paper-Scissors | Change one die to a 3.
+Yukon | Klondike | Move any three card stack onto any card.
 
 Italicized moves are not coded yet.
 
@@ -88,5 +89,6 @@ Spider | Only the spider crawls the web.
 Strategy | That does not compute.
 Wumpus | You're hunting a wumpus, not a gipf.
 Yacht | No hablo Ingles.
+Yukon | That is not one of the eleven words for snow.
 
 [[What Graph Plan?]]
