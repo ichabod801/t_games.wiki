@@ -26,11 +26,11 @@ Use single quotes for **string literals**, unless the string contains single quo
 
 Use one space around all **binary operators**.
 
-When writing **English**, use the most recent AP Stylebook. Aim for high school level writing, not undergraduate or graduate level. Yes, most programmers have a college degree. No, they didn't all get them in English speaking countries. Additionally, I would like to think this project is good for younger programmers. So keep it simple and keep it clean.
+When writing **English**, use the most recent AP Stylebook. Aim for high school level writing, not undergraduate or graduate level. Yes, most programmers have a college degree. No, they didn't all get them in English speaking countries. Additionally, I would like to think this project is good for younger programmers. So keep it simple and keep it clean. Oxford commas, 'they' for third person singular, and data as a collective noun are in effect.
 
 **Game names** in comments and other documentation should always be capitalized.
 
-**Every game** needs a `__repr__`. It should return a string such that eval(repr(obj)) == obj (or at least equivalent, if not actually ==). If this is not possible, or if the length of that string will average over 35 characters, instead give a debugging text representation. The debugging text representation should be of the form '<ClassName [info]>' where [info] is replace with any information that would be useful while deugging.
+**Every game** needs a `__repr__`. It should return a string such that eval(repr(obj)) == obj (or at least equivalent, if not actually ==). If this is not possible, or if the length of that string will average over 35 characters, instead give a debugging text representation. The debugging text representation should be of the form '<ClassName [info]>' where [info] is replace with any information that would be useful while debugging.
 
 ### Naming Conventions
 
@@ -71,14 +71,6 @@ In general, items in docstring lists should be alphabetical, with dunders before
 The docstring for the `__repr__` method is """Generate a computer readable text representation. (str)""" if eval(repr(obj)) == obj, and is """Generate a debugging text representation. (str)""" otherwise. The docstring for the `__str__` method is always """Generate a human readable text representation. (str)"""
 
 Do not use **attribute docstrings** for class attributes or constants. Class attributes and constants do not need comments unless there was something hard or tricky to get them to work right.
-
-## Test Code
-
-Methods in sub-classes of unittest.TestCase should use mixedCase for names, to match the setUp and tearDown methods.
-
-Docstrings in TestCase sub-classes should be single line for the class and the methods. The class docstring should indicate that the class is a sub-class of TestCase, but the method docstrings should not indicate a return type. The setUp and tearDown methods should not have docstrings. The test methods should have docstrings that make the error and verbose output intelligible. Other non-test methods, non-TestCase classes, and functions should have docstrings as specified above.
-
-Names for test cases should follow a ObjectMethodTypeTest naming structure. If all the tests for a method fit in one test case, the type portion should be dropped. Test cases for functions should drop the method portion.
 
 ## Commit Messages
 
