@@ -18,7 +18,7 @@ This is the original list of games (sort of) that I had planned to make for the 
 * card
   * solitaire
     * closed
-      * sorters: Golf, Quadrille
+      * sorters: Golf, *Quadrille*
       * builders: *Canfield*, *Forty Thieves*, *Klondike*
       * other: *Monte Carlo*, Accordion
 * card
@@ -32,7 +32,7 @@ This is the original list of games (sort of) that I had planned to make for the 
   * jeopardy: *Pig*, Zip
   * category: *Yacht*, Poker Dice
   * liar: Dudo, *[[Liar's Dice]]*
-  * other: *Solitaire Dice*, [[Mate]]
+  * other: *Solitaire Dice*, *[[Mate]]*
 * gambling
   * dice: *[[Craps]]*, Mexico
   * cards: *Blackjack*, Baccarat
