@@ -8,11 +8,11 @@ Nuclear arsenals: How many missiles in each country, along with megatonnage and 
 
 Missile defense systems: Who has them and how good are they?
 
-Targets: World cities with population and location, including national capitals. Military targets, although I'm not sure how to rank them. Industrial and agricultural targets.
+Targets: World cities with population and location, including national capitals. Military targets, although I'm not sure how to rank them. Industrial and agricultural targets. I downloaded a database of cities. It will require attribution (SimpleMaps Word Cities Database) and a link to the Creative Commons License (Atr 4.0, I think).
 
 Political alliances: Who allies with what power? Who are typical/traditional enemies?
 
-I'm going to be using longitude and latitude a lot. I'm going to need a good distance formula for that. I should also allow for the user to enter the longitude and latitude of targets that aren't in the game's database.
+I'm going to be using longitude and latitude a lot. I'm going to need a good distance formula for that. I should also allow for the user to enter the longitude and latitude of targets that aren't in the game's database. Note that SimpleMaps has Python code for that.
 
 ## How the Game Would Work
 
