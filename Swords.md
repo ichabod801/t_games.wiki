@@ -42,7 +42,7 @@ That seemed clearer as to which hexes have pieces. However, since the rows are d
             /     \    
       _____/       \_____
      /     \       /     \
-    /       \__2_4/  OR1  \
+    /       \__2_4/  OR3  \
     \       /     \       /
      \__1_3/       \__3_4/
      /     \       /     \
