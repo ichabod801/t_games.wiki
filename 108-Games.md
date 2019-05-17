@@ -5,7 +5,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
   * race: parchesi, maze generator
   * space: Tic-Tac-Toe (MNK), 3D tic-tac-toe, quantum tic-tac-toe, niner, reversi
   * theme: the landlord game
-  * war: Star Trek text game, swords (melee), sorcery (wizard)
+  * war: Star Trek text game, [[Swords]] (melee), sorcery (wizard)
 * dice
   * jeopardy: two die pig, piglett
 * card
