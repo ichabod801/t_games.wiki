@@ -34,4 +34,10 @@ E: -1 (D: -2)
 
 Then it's at least clear what the results of any move will be. It still would be as easy to see how the moves will affect later moves, but it is easy to implement.
 
-The next question is how do you make a random connected graph? See if someone has solved that problem already.
+The next question is how do you make a random connected graph? See if someone has solved that problem already. Searching found me this:
+
+> Start at any vertex and do a simple random walk on the graph. Each time a vertex is first encountered, mark the edge from which it was discovered. When all the vertices are discovered, the marked edges form a random spanning tree. This algorithm is easy to code up, has small running time constants, and has a nice proof that it generates trees with the right probabilities.
+
+- David Bruce Wilson
+
+I am assuming that the random walk occurs on a fully connected graph. Once you have the spanning tree, you can added edges at random until you have the number of edges required.
