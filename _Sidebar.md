@@ -23,4 +23,8 @@
     * [[Space Traders]]
     * [[War]]
   * [[108 Games]]
+    * [[Conway's Life]]
+    * [[The Dollar Game]]
+    * [[Oregon Trail]]
+    * [[Swords]]
 * [[Long Term Plan]]
