@@ -40,4 +40,4 @@ The next question is how do you make a random connected graph? See if someone ha
 
 - David Bruce Wilson
 
-I am assuming that the random walk occurs on a fully connected graph. Once you have the spanning tree, you can added edges at random until you have the number of edges required.
+I am assuming that the random walk occurs on a fully connected graph. Once you have the spanning tree, you can added edges at random until you have the number of edges required. However, you could just do it from the grid tree, with diagonal connections. Maybe work that as an option, with the graphical display.
