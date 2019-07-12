@@ -2,4 +2,4 @@ This was a game I originally wrote in Middle School on my mom's Apple ][. I reme
 
 My idea for the reboot was to have there be bot players in other ships flying around at the same time. Then you could apply some supply/demand economics, with prices going up and down when commodities were bought and sold.
 
-I'm thinking of having different ships you can buy, which are mentioned only by codes. But the codes match fictional ships. You start out on a 0K-364 (Firefly). You could also get a YT-1300 (Millenium Falcon). If I could find two or three other smuggling ships with code designations, that would work beautifully.
+I'm thinking of having different ships you can buy, which are mentioned only by codes. But the codes match fictional ships. You start out on a 0K-364 (Firefly). You could also get a YT-1300 (Millenium Falcon). If I could find two or three other smuggling ships with code designations, that would work beautifully. CM-88B (Nostromo from Alien), RG-132 (Vorkosigan series). That's all I can find online. I could add in an IX-801 for me, I suppose.
