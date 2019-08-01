@@ -28,4 +28,8 @@ Oregon Trail has been added as a super gipf game. It can gipf to any game, and a
 
 The cycle for the Willowbranch games is short: Solitaire Dice -> Gargantua -> Mate -> Yukon -> Klondike. That connects the That connects the Pig/Wumpus cycle to the Wumpus/Battleships cycle. Note that since Sparrowleaf connects the Wumpus/Battleships cycle to the Battleships/Pig cycle, the next set of games should connect the Battleships/Pig cycle to the Pig/Wumpus cycle. Then we can start connecting the cycles that started with the Sparrowleaf cycle.
 
+### Mossbark
+
+The Mossbark cycle needs to connect the Battleships/Pig cycle to the Pig/Wumpus cycle, and it needs to include Thoughtful Solitaire (which was not connected when it was released). The plan is Rock-Paper-Scissors -> Slider Puzzle -> Prisoner's Dilemma -> The Dollar Game -> Thoughtful Solitaire -> Chess -> Global Thermonuclear War -> Humarabi. In addition, Slider would gipf to Thoughtful Solitaire (so you didn't have to go through the theoretical games), Canfield would connect to the Prisoner's Dilemma, The Dollar Game would connect to Blackjack, Klondike would connect to Thoughtful Solitaire (duh), and Chess would connect to Mate (duh).
+
 [[Why Girls in Pillow Fights?]]
