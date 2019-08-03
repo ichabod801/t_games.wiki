@@ -44,6 +44,7 @@ Pyramid | Monte Carlo | Shift all cards to the left (visually).
 Pyramid | Spider | Remove any unblocked cards on the pyramid.
 Quadrille | Yacht | Add another pass through the deck.
 Rock-Paper-Scissors | Forty Thieves | loss counts as draw
+Rock-Paper-Scissors | Slider Puzzle | draw counts as win
 Roulette | Blackjack | the next spin will be black
 Roulette | Connect Four | make a corner bet, one of them will win at 4:1
 Roulette | Klondike | the next spin will be a multiple of 7
