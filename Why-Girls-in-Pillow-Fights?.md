@@ -16,6 +16,7 @@ Crazy Eights | Strategy | can match one lower or higher in rank
 Cribbage | Backgammon | pairs score four points for one round
 Cribbage | Craps | discard a card and get a new one
 Cribbage | Crazy Eights | skip the next player's turn play phase
+The Dollar Game | Thoughtful Solitaire | Move one dollar between any two nodes.
 Freecell | Hamurabi | put a free cell card on any tableau pile
 Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
@@ -73,6 +74,7 @@ Connect Four | Yeah, just go two blocks up and take a right. You can't miss it.
 Craps | Look, I only speak two languages: English and Bad English.
 Crazy Eights | I'm sorry, I quit gipfing for Lent.
 Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
+The Dollar Game | Can you gipf a dollar to a fellow American down on his luck?
 Freecell | There are no valid moves for the gipf of spades.
 Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates.
 Hamurabi | The priests of Gipf reject your offering.
