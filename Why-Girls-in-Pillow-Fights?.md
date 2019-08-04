@@ -40,6 +40,7 @@ Ninety-Nine | yacht | gain a token
 Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
+Prisoner's Dilemma | The Dollar Game | You can make a defection that is seen as a cooperation
 Pyramid | Monte Carlo | Shift all cards to the left (visually).
 Pyramid | Spider | Remove any unblocked cards on the pyramid.
 Quadrille | Yacht | Add another pass through the deck.
@@ -50,6 +51,8 @@ Roulette | Connect Four | make a corner bet, one of them will win at 4:1
 Roulette | Klondike | the next spin will be a multiple of 7
 Solitaire Dice | Freecell | free ride
 Solitaire Dice | Gargantua | Change one number into a six.
+Slider Puzzle | Prisoner's Dilemma | Rotate three tiles.
+Slider Puzzle | Thoughtful Solitaire | Solve one row.
 Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
@@ -81,10 +84,12 @@ Monte Carlo | But reality is just a simulation, so does gipfing really matter?
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
 Oregon Trail | Y'all'd have to ask the Pawnee 'bout that.
 Pig | Say what?
+Prisoner's Dilemma | Dude, Gipf got parole last year. I'm Gorf.
 Pyramid | No, it's Giza. Gee-zah.
 Quadrille | I don't know that dance.
 Roulette | That bet is not available on this layout.
 RPS | No thank you.
+Slider | Language!
 Solitaire Dice | I don't understand.
 Spider | Only the spider crawls the web.
 Strategy | That does not compute.
