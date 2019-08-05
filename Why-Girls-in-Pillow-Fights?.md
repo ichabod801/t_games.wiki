@@ -22,6 +22,7 @@ Freecell | Hamurabi | put a free cell card on any tableau pile
 Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
 Gargantua | Mate | Turn all of the aces face up
+Global Thermonuclear War | Hamurabi | Set your nation's death toll to 0.
 Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | Get a random correct letter for free.
@@ -80,6 +81,7 @@ Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
 The Dollar Game | Can you gipf a dollar to a fellow American down on his luck?
 Freecell | There are no valid moves for the gipf of spades.
 Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates.
+Global Thermonuclear War | I DO NOT RECOGNIZE THAT COUNTRY.
 Hamurabi | The priests of Gipf reject your offering.
 Hangman | Tamsk.
 Klondike | My hovercraft is full of eels.
