@@ -30,6 +30,6 @@ The cycle for the Willowbranch games is short: Solitaire Dice -> Gargantua -> Ma
 
 ### Mossbark
 
-The Mossbark cycle needs to connect the Battleships/Pig cycle to the Pig/Wumpus cycle, and it needs to include Thoughtful Solitaire (which was not connected when it was released). The plan is Rock-Paper-Scissors -> Slider Puzzle -> Prisoner's Dilemma -> The Dollar Game -> Thoughtful Solitaire -> Chess -> Global Thermonuclear War -> Humarabi. In addition, Slider would gipf to Thoughtful Solitaire (so you didn't have to go through the theoretical games), Canfield would connect to the Prisoner's Dilemma, The Dollar Game would connect to Blackjack, Klondike would connect to Thoughtful Solitaire (duh), and Chess would connect to Mate (duh).
+The Mossbark cycle needs to connect the Battleships/Pig cycle to the Pig/Wumpus cycle, and it needs to include Thoughtful Solitaire (which was not connected when it was released). The plan is Rock-Paper-Scissors -> Slider Puzzle -> Prisoner's Dilemma -> The Dollar Game -> Thoughtful Solitaire -> Chess -> Global Thermonuclear War -> Humarabi. In addition, Slider would gipf to Thoughtful Solitaire (so you didn't have to go through the theoretical games), Canfield would connect to the Prisoner's Dilemma, Blackjack to The Dollar Game, Thoughtful Solitaire to Klondike (duh), and Chess would connect to Mate (duh).
 
 [[Why Girls in Pillow Fights?]]
