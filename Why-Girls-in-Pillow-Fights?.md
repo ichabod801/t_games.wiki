@@ -37,7 +37,7 @@ Monte Carlo | Craps | Randomize the tableau.
 Monte Carlo | Quadrille | Match a non-adjacent pair.
 Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
-Ninety-Nine | yacht | gain a token
+Ninety-Nine | Yacht | gain a token
 Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
@@ -58,6 +58,7 @@ Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
 Strategy | Roulette | Switch two adjacent cards in a pile.
+Thoughtful Solitaire | Chess | Randomize the largest tableau pile.
 Yacht | Rock-Paper-Scissors | Change one die to a 3.
 Yukon | Klondike | Move any three card stack onto any card.
 
@@ -95,6 +96,7 @@ Slider | Language!
 Solitaire Dice | I don't understand.
 Spider | Only the spider crawls the web.
 Strategy | That does not compute.
+Thoughtful Solitaire | That's exactly what I was thinking!
 Wumpus | You're hunting a wumpus, not a gipf.
 Yacht | No hablo Ingles.
 Yukon | That is not one of the eleven words for snow.
