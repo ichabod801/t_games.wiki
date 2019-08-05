@@ -8,6 +8,7 @@ Blackjack | Ninety-Nine | the dealer can't draw
 Bisley | Liar's Dice | Randomize any one tableau pile.
 Bisley | Strategy | Lane one stack.
 Canfield | Blackjack | build a jack on any thing
+Chess | Global Thermonuclear War | Randomly remove one enemy pawn.
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
 Craps | Crazy Eights | next roll is an eight
@@ -71,6 +72,7 @@ Battleships | Gesundheit
 Bisley | Non sequitur, one-love.
 Blackjack | ValueError: gipf
 Canfield | I'm sorry, I don't speak Flemish.
+Chess | I'm sorry, but that's a violation of the Laws of Chess, section 10, subsection 8, paragraph 3, line 2, as ammended by the Carlsen Convention of 1809.
 Connect Four | Yeah, just go two blocks up and take a right. You can't miss it.
 Craps | Look, I only speak two languages: English and Bad English.
 Crazy Eights | I'm sorry, I quit gipfing for Lent.
