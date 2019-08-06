@@ -4,7 +4,8 @@ Backgammon | Connect Four | move a piece vertically
 Battleships | Canfield | free random hit
 Battleships | Pig | bonus shot if you get a hit
 Battleships | Hunt the Wumpus | learn the location of a specific ship type
-Blackjack | Ninety-Nine | the dealer can't draw
+Blackjack | Ninety-Nine | The dealer can't draw
+Blackjack | The Dollar Game | Swap out any card for a new one.
 Bisley | Liar's Dice | Randomize any one tableau pile.
 Bisley | Strategy | Lane one stack.
 Canfield | Blackjack | Build a jack on any thing.
