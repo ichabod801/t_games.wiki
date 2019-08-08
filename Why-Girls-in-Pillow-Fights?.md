@@ -70,43 +70,44 @@ Yukon | Klondike | Move any three card stack onto any card.
 
 Italicized moves are not coded yet.
 
-Game | Confusion
----- | ---------
-Backgammon | I'm sorry, I didn't catch that.
-Battleships | Gesundheit
-Bisley | Non sequitur, one-love.
-Blackjack | ValueError: gipf
-Canfield | I'm sorry, I don't speak Flemish.
-Chess | I'm sorry, but that's a violation of the Laws of Chess, section 10, subsection 8, paragraph 3, line 2, as ammended by the Carlsen Convention of 1809.
-Connect Four | Yeah, just go two blocks up and take a right. You can't miss it.
-Craps | Look, I only speak two languages: English and Bad English.
-Crazy Eights | I'm sorry, I quit gipfing for Lent.
-Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue.
-The Dollar Game | Can you gipf a dollar to a fellow American down on his luck?
-Freecell | There are no valid moves for the gipf of spades.
-Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates.
-Global Thermonuclear War | I DO NOT RECOGNIZE THAT COUNTRY.
-Hamurabi | The priests of Gipf reject your offering.
-Hangman | Tamsk.
-Klondike | My hovercraft is full of eels.
-Liar's Dice | You believe that old wives' tale?
-Mate | That capture can only be done en passant.
-Monte Carlo | But reality is just a simulation, so does gipfing really matter?
-Ninety-Nine | Girls in pillow fights? Come on, this is a family game.
+Game | Confusion | Cycle
+---- | --------- | -----
+Backgammon | I'm sorry, I didn't catch that. | PigWump
+Battleships | Gesundheit | Hub
+Bisley | Non sequitur, one-love. | Sparrow
+Blackjack | ValueError: gipf | BatPig
+Canfield | I'm sorry, I don't speak Flemish. | BatPig
+Chess | I'm sorry, but that's a violation of the Laws of Chess, section 10, subsection 8, paragraph 3, line 2, as ammended by the Carlsen Convention of 1809. | Moss
+Connect Four | Yeah, just go two blocks up and take a right. You can't miss it. | PigWump
+Craps | Look, I only speak two languages: English and Bad English. | WumpBat
+Crazy Eights | I'm sorry, I quit gipfing for Lent. | WumpBat
+Cribbage | I'm sorry, sir, but that is simply not acceptable in this venue. | PigWump
+The Dollar Game | Can you gipf a dollar to a fellow American down on his luck? | Moss
+Forty Thieves | I'm sorry, I quit gipfing for Lent. | BatPig
+Freecell | There are no valid moves for the gipf of spades. | PigWump
+Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates. | Willow
+Global Thermonuclear War | I DO NOT RECOGNIZE THAT COUNTRY. | Moss
+Hamurabi | The priests of Gipf reject your offering. | PigWump
+Hangman | Tamsk. | WumpBat
+Klondike | My hovercraft is full of eels. | WumpBat
+Liar's Dice | You believe that old wives' tale? | Sparrow
+Mate | That capture can only be done en passant. | Willow
+Monte Carlo | But reality is just a simulation, so does gipfing really matter? | Sparrow
+Ninety-Nine | Girls in pillow fights? Come on, this is a family game. | BatPig
 Oregon Trail | Y'all'd have to ask the Pawnee 'bout that.
-Pig | Say what?
-Prisoner's Dilemma | Dude, Gipf got parole last year. I'm Gorf.
-Pyramid | No, it's Giza. Gee-zah.
-Quadrille | I don't know that dance.
-Roulette | That bet is not available on this layout.
-RPS | No thank you.
-Slider | Language!
-Solitaire Dice | I don't understand.
-Spider | Only the spider crawls the web.
-Strategy | That does not compute.
-Thoughtful Solitaire | That's exactly what I was thinking!
-Wumpus | You're hunting a wumpus, not a gipf.
-Yacht | No hablo Ingles.
-Yukon | That is not one of the eleven words for snow.
+Pig | Say what? | Hub
+Prisoner's Dilemma | Dude, Gipf got parole last year. I'm Gorf. | Moss
+Pyramid | No, it's Giza. Gee-zah. | Sparrow
+Quadrille | I don't know that dance. | Sparrow
+Roulette | That bet is not available on this layout. | WumpBat
+RPS | No thank you. | BatPig
+Slider | Language! | Moss
+Solitaire Dice | I don't understand. | PigWump
+Spider | Only the spider crawls the web. | Sparrow
+Strategy | That does not compute. | WumpBat
+Thoughtful Solitaire | That's exactly what I was thinking! | Moss
+Wumpus | You're hunting a wumpus, not a gipf. | Hub
+Yacht | No hablo Ingles. | BatPig
+Yukon | That is not one of the eleven words for snow. | Willow
 
 [[What Graph Plan?]]
