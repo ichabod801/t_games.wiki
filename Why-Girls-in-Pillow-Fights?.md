@@ -11,6 +11,7 @@ Bisley | Strategy | Lane one stack.
 Canfield | Blackjack | Build a jack on any thing.
 Canfield | Prisoner's Dilemma | Lane any otherwise playable card.
 Chess | Global Thermonuclear War | Randomly remove one enemy pawn.
+Chess | Mate | Randomly upgrade one of your pawns to a knight.
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
 Craps | Crazy Eights | next roll is an eight
@@ -62,7 +63,8 @@ Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
 Strategy | Roulette | Switch two adjacent cards in a pile.
-Thoughtful Solitaire | Chess | Randomize the largest tableau pile.
+Thoughtful Solitaire | Chess | Move a tableau card to the top of its pile.
+Thoughtful Solitaire | Klondike | Move a reserve card to the top of its pile.
 Yacht | Rock-Paper-Scissors | Change one die to a 3.
 Yukon | Klondike | Move any three card stack onto any card.
 
