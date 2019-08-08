@@ -94,7 +94,7 @@ Liar's Dice | You believe that old wives' tale? | Sparrow
 Mate | That capture can only be done en passant. | Willow
 Monte Carlo | But reality is just a simulation, so does gipfing really matter? | Sparrow
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game. | BatPig
-Oregon Trail | Y'all'd have to ask the Pawnee 'bout that.
+Oregon Trail | Y'all'd have to ask the Pawnee 'bout that. | Super
 Pig | Say what? | Hub
 Prisoner's Dilemma | Dude, Gipf got parole last year. I'm Gorf. | Moss
 Pyramid | No, it's Giza. Gee-zah. | Sparrow
