@@ -38,6 +38,6 @@ I had various ideas about how to move on. We've got the hub and two layers of cy
 
 ### Flutterleaf
 
-Since we have a ditz game (Snakes and Ladders) I don't want to connect this to the two ditz alleys (Quadrille and Global Thermonuclear War). So let's connect Yukon to Gargantua.
+Since we have a ditz game (Snakes and Ladders) I don't want to connect this to the two ditz alleys (Quadrille and Global Thermonuclear War). The other two alleys are in the same cycle, so we don't want to connect them. So let's connect Yukon to Canfield: Yukon -> Slot Machines -> Snakes and Ladders -> Guess a Number -> Canfield. To avoid any new alleys, let's also connect Craps -> Slot Machines, Snakes and Ladders -> Forty Thieves, and Guess a Number -> Ninety-Nine.
 
 [[Why Girls in Pillow Fights?]]
