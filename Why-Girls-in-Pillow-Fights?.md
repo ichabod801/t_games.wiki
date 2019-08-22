@@ -67,6 +67,7 @@ Thoughtful Solitaire | Chess | Move a tableau card to the top of its pile.
 Thoughtful Solitaire | Klondike | Move a reserve card to the top of its pile.
 Yacht | Rock-Paper-Scissors | Change one die to a 3.
 Yukon | Klondike | Move any three card stack onto any card.
+Yukon | Slot Machines | Randomly rotate the up cards of any one tableau pile.
 
 Italicized moves are not coded yet.
 
