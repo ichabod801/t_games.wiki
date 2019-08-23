@@ -60,6 +60,7 @@ Solitaire Dice | Gargantua | Change one number into a six.
 Slider Puzzle | Prisoner's Dilemma | Rotate three tiles.
 Slider Puzzle | Thoughtful Solitaire | Solve one row.
 Slot Machines | Snakes and Ladders | Get enough free spins for a maximum play.
+Snakes and Ladders | Number Guessing Game | Your next roll is a 6.
 Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
@@ -105,6 +106,7 @@ Roulette | That bet is not available on this layout. | WumpBat
 RPS | No thank you. | BatPig
 Slider Puzzle | Language! | Moss
 Slot Machines | The Gipf machine is out for repairs. | Flutter
+Snakes and Ladders | Square #81 is a gipf across to sqaure #81. | Flutter
 Solitaire Dice | I don't understand. | PigWump
 Spider | Only the spider crawls the web. | Sparrow
 Strategy | That does not compute. | WumpBat
