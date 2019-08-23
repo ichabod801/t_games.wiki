@@ -15,6 +15,7 @@ Chess | Mate | Randomly upgrade one of your pawns to a knight.
 Connect Four | Roulette | your opponent's next move is random
 Connect Four | Hunt the Wumpus | reverse one column
 Craps | Crazy Eights | next roll is an eight
+Craps | Slot Machines | The next roll is a pair.
 Crazy Eights | Spider | Can play any card, has no effect on the current suit.
 Crazy Eights | Strategy | can match one lower or higher in rank
 Cribbage | Backgammon | pairs score four points for one round
