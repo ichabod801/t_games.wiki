@@ -45,6 +45,7 @@ Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
 Ninety-Nine | Yacht | gain a token
 Number Guessing Game | Canfield | Make the game 'forget' your last guess.
+Number Guessing Game | Ninety-Nine | Learn the secret number modulo 9.
 Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
