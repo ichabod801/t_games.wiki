@@ -43,6 +43,7 @@ Monte Carlo | Quadrille | Match a non-adjacent pair.
 Ninety-Nine | Blackjack | pass without losing a token
 Ninety-Nine | Crazy Eights | eights and nines are reversed for one play
 Ninety-Nine | Yacht | gain a token
+Number Guessing Game | Canfield | Make the game 'forget' your last guess.
 Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
@@ -97,6 +98,7 @@ Liar's Dice | You believe that old wives' tale? | Sparrow
 Mate | That capture can only be done en passant. | Willow
 Monte Carlo | But reality is just a simulation, so does gipfing really matter? | Sparrow
 Ninety-Nine | Girls in pillow fights? Come on, this is a family game. | BatPig
+Number Guessing Game | Gipf is inside the innermost possible secret number.
 Oregon Trail | Y'all'd have to ask the Pawnee 'bout that. | Super
 Pig | Say what? | Hub
 Prisoner's Dilemma | Dude, Gipf got parole last year. I'm Gorf. | Moss
