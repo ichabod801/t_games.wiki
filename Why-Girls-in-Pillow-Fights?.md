@@ -63,6 +63,7 @@ Slider Puzzle | Prisoner's Dilemma | Rotate three tiles.
 Slider Puzzle | Thoughtful Solitaire | Solve one row.
 Slot Machines | Snakes and Ladders | Get enough free spins for a maximum play.
 Snakes and Ladders | Number Guessing Game | Your next roll is a 6.
+Snakes and Ladders | Forty Thieves | Choose 1-5 as your next roll.
 Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
