@@ -14,7 +14,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
   * solitaire: strategy, terrace, bouquet, thoughtful (see issue #126).
 * gambling
   * cards: poker, acey ducey
-  * other: horse races (bit races?).
+  * other: horse races ([[Bit Races]]?).
 * other
   * simulation: santa paravia, [[Oregon Trail]], basket ball (robot wars?), lunar/lem/rocket (101)
 * other
