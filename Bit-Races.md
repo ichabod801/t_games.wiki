@@ -1,0 +1,7 @@
+The racers would be bit patterns, maybe as two-digit hexadecimal numbers. Every fraction of a second they would get displayed again, with the faster ones having more 0s and 1s before them. At the far side of the screen would be pipes indicating the finish line.
+
+I'm thinking three phases to the race. Each racer has different random variables for each phase of the race. As in, 'He breaks late, everybody knows this.' Have three races, and then have a qualifying race, with champions from the first three races. Stakes are higher (min bet, I guess), and the fraction of a second is smaller. Every three qualifying races you have a premiere race: The CPU Derby, the ROM Stakes, and the RAM Challenge. Again, higher stakes, faster times.
+
+You could have injuries based on how many maximum values each bit pattern got. Or maybe not, to avoid the torture stigma of horse racing.
+
+The one problem is three races. It would work better as a power of two. But it is 4 with the qualifier, and then 13 with the premier, for 39 races. But really it's the feeding system, one third feeds into each better race. It would be better if it was one quarter, but then it goes up to 63 races for a season, which I doubt anyone wants to play. If it was two races per qualifier, it would only be 21 races per season, which I think is more doable. I was thinking with three races the bottom third could be out for the rest of the season, but maybe I could have the bottom quarter be out with two races.
