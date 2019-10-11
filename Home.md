@@ -2,4 +2,4 @@ This is the t_games wiki, and it's going to be kind of random for a while. There
 
 Damn. I went and organized it. Sorry, it's my [[OCF]].
 
-The code count after the end of Edgewood and Issue #18 (which cleaned out issues posing as comments) is 10,233 lines of code, 6,500 lines of comments, and 2,300 blank lines.
+The code count after issue #307 (Calvin Cards) is 19,055 lines of code, 12,314 lines of comments, and 4,066 blank lines.
