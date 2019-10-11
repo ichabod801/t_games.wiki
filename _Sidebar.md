@@ -23,6 +23,7 @@
     * [[Space Traders]]
     * [[War]]
   * [[108 Games]]
+    * [[Bit Races]]
     * [[Conway's Life]]
     * [[The Dollar Game]]
     * [[Oregon Trail]]
