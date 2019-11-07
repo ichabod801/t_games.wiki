@@ -40,4 +40,8 @@ I had various ideas about how to move on. We've got the hub and two layers of cy
 
 Since we have a ditz game (Snakes and Ladders) I don't want to connect this to the two ditz alleys (Quadrille and Global Thermonuclear War). The other two alleys are in the same cycle, so we don't want to connect them. So let's connect Yukon to Canfield: Yukon -> Slot Machines -> Snakes and Ladders -> Guess a Number -> Canfield. To avoid any new alleys, let's also connect Craps -> Slot Machines, Snakes and Ladders -> Forty Thieves, and Guess a Number -> Ninety-Nine.
 
+### Standingoak
+
+We need to gipf Gin Rummy, Calvin Cards, and Hearts. We want to eliminate the alleys Gargantua, Global Thermonuclear War, and Quadrille. Let's turn those alleys into forks by merging them into the Standingoak games: Quadrille -> Hearts, Gargantua -> Calvin Cards, and Global Thermonuclear War -> Gin Rummy. Then let's do the cycle from a merge to a fork, filling them out. Since these are all card games, let's make the bases non-card games. Valid forks would be Chess, Liar's Dice, Number Guessing, RPS, Slider Puzzle, and Snakes and Ladders. Valid merges would be Backgammon, Hangman, Mate, Prisoner's Dilemma, Slot Machines, The Dollar Game, and Yacht. Let's go with Backgammon -> Hearts -> Calvin Cards -> Gin Rummy -> Liar's Dice. Also, Prisoner's Dilemma should really go to Hangman. Add that in. That makes all of the new game merges. Let's do Calvin Cards -> RPS and Gin Rummy -> Chess, which also fills out two merges.
+
 [[Why Girls in Pillow Fights?]]
