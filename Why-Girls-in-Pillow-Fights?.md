@@ -52,6 +52,7 @@ Pig | Solitaire Dice | pick one of two rolls
 Prisoner's Dilemma | The Dollar Game | You can make a defection that is seen as a cooperation
 Pyramid | Monte Carlo | Shift all cards to the left (visually).
 Pyramid | Spider | Remove any unblocked cards on the pyramid.
+Quadrille | Hearts | Bring the next hearts to the top of the waste.
 Quadrille | Yacht | Add another pass through the deck.
 Rock-Paper-Scissors | Forty Thieves | loss counts as draw
 Rock-Paper-Scissors | Slider Puzzle | draw counts as win
