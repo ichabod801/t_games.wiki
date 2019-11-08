@@ -31,6 +31,7 @@ Global Thermonuclear War | Hamurabi | Set your nation's death toll to 0.
 Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | Get a random correct letter for free.
+Hearts | Calvin Cards | Force random play for the rest of the trick.
 Hunt the Wumpus | Pig | giant bats
 Hunt the Wumpus | Battleships | moves the wumpus
 Hunt the Wumpus | Hangman | learn where the nearest pit is
@@ -98,6 +99,7 @@ Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates. | Wi
 Global Thermonuclear War | I DO NOT RECOGNIZE THAT COUNTRY. | Moss
 Hamurabi | The priests of Gipf reject your offering. | PigWump
 Hangman | Tamsk. | WumpBat
+Hearts | Bless your heart. | Standing
 Klondike | My hovercraft is full of eels. | WumpBat
 Liar's Dice | You believe that old wives' tale? | Sparrow
 Mate | That capture can only be done en passant. | Willow
