@@ -27,6 +27,7 @@ Freecell | Hamurabi | put a free cell card on any tableau pile
 Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
 Gargantua | Mate | Turn all of the aces face up
+Gargantua | Calvin Cards | Get another pass through the deck.
 Global Thermonuclear War | Hamurabi | Set your nation's death toll to 0.
 Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
