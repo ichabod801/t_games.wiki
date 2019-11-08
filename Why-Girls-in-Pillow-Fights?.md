@@ -9,6 +9,8 @@ Blackjack | Ninety-Nine | The dealer can't draw
 Blackjack | The Dollar Game | Swap out any card for a new one.
 Bisley | Liar's Dice | Randomize any one tableau pile.
 Bisley | Strategy | Lane one stack.
+Calvin Cards | Gin Rummy | Force a change in the build rules.
+Calvin Cards | Rock-Paper-Scissors | Flip half the tableau cards face up.
 Canfield | Blackjack | Build a jack on any thing.
 Canfield | Prisoner's Dilemma | Lane any otherwise playable card.
 Chess | Global Thermonuclear War | Randomly remove one enemy pawn.
@@ -87,6 +89,7 @@ Backgammon | I'm sorry, I didn't catch that. | PigWump
 Battleships | Gesundheit | Hub
 Bisley | Non sequitur, one-love. | Sparrow
 Blackjack | ValueError: gipf | BatPig
+Calvin Cards | You stumbled past the perimeter of confusion. | Standing
 Canfield | I'm sorry, I don't speak Flemish. | BatPig
 Chess | I'm sorry, but that's a violation of the Laws of Chess, section 10, subsection 8, paragraph 3, line 2, as ammended by the Carlsen Convention of 1809. | Moss
 Connect Four | Yeah, just go two blocks up and take a right. You can't miss it. | PigWump
