@@ -1,6 +1,7 @@
 From | To | Move
 ---- | -- | -----
 Backgammon | Connect Four | move a piece vertically
+Backgammon | Hearts | free turn if you rolled badly
 Battleships | Canfield | free random hit
 Battleships | Pig | bonus shot if you get a hit
 Battleships | Hunt the Wumpus | learn the location of a specific ship type
