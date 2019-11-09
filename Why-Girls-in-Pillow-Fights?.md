@@ -30,7 +30,10 @@ Forty Thieves | Freecell | move any one card from the waste
 Forty Thieves | Pig | free any one ace by moving the cards above it to the waste
 Gargantua | Mate | Turn all of the aces face up
 Gargantua | Calvin Cards | Get another pass through the deck.
+Gin Rummy | Chess | Change a card's rank.
+Gin Rummy | Liar's Dice | Change a card's suit.
 Global Thermonuclear War | Hamurabi | Set your nation's death toll to 0.
+Global Thermonuclear War | Gin Rummy | Get 108 more bombs.
 Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | Get a random correct letter for free.
@@ -100,6 +103,7 @@ The Dollar Game | Can you gipf a dollar to a fellow American down on his luck? |
 Forty Thieves | I'm sorry, I quit gipfing for Lent. | BatPig
 Freecell | There are no valid moves for the gipf of spades. | PigWump
 Gargantua | Gargantua decidedly dislikes miniscule linguistic particulates. | Willow
+Gin Rummy | I think you've had a bit too much to drink.
 Global Thermonuclear War | I DO NOT RECOGNIZE THAT COUNTRY. | Moss
 Hamurabi | The priests of Gipf reject your offering. | PigWump
 Hangman | Tamsk. | WumpBat
