@@ -58,6 +58,7 @@ Pig | Battleships | roll a two
 Pig | Hunt the Wumpus | see your next roll, then choose to roll or stop
 Pig | Solitaire Dice | pick one of two rolls
 Prisoner's Dilemma | The Dollar Game | You can make a defection that is seen as a cooperation
+Prisoner's Dilemma | Hangman | Get the temptation score no matter what.
 Pyramid | Monte Carlo | Shift all cards to the left (visually).
 Pyramid | Spider | Remove any unblocked cards on the pyramid.
 Quadrille | Hearts | Bring the next hearts to the top of the waste.
