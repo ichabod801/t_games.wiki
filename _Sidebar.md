@@ -12,7 +12,7 @@
     * [[Craps]]
     * [[Liar's Dice]]
   * [[Original Game List]]
-    * [[Adventure]]
+    * [[Adventure]] ([[P-Machine]])
     * [[Chess]]
     * [[Crescent]]
     * [[Global Thermonuclear War]]
