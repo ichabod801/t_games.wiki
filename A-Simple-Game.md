@@ -1,20 +1,25 @@
-Let's take a look at a simple t_games game. For this example we will use a number guessing game. 
+Let's take a look at a simple game for t_games. For this example we will use the game Pig. There is already a version of Pig in t_games, but we are using a stripped down version of the game here as an example.
 
 ```python
 """
-number_guessing_game.py
+piggy_game.py
 
-A simple game for a tutorial.
+A game of Pig.
+
+Constants:
+CREDITS: The credits for Pig. (str)
+RULES: The rules for Pig. (str)
 
 Classes:
-NumberGuess: A number guessing game. (game.Game)
+Pig: A game of Pig. (game.Game)
+PigBot: A simple AI for Pig. (player.Bot)
 """
-
 
 import random
 
-import t_games.game as game
-
+from .. import dice
+from .. import game
+from .. import player
 
 CREDITS = """
 Game Design: Traditional
@@ -22,190 +27,177 @@ Game Programming: Craig "Ichabod" O'Brien
 """
 
 RULES = """
-You must guess a number between 1 and 100. After each guess, you will be told
-if you guessed too high or too low, and given a chance to guess again. If you
-can guess the number in less than six turns, you win.
+On your turn you can roll the die. If you roll a one, your turn is over and you
+score nothing that turn. Otherwise, the roll is added to the turn score. At any
+time before you roll a one, you can stop and add the turn score to your score.
+The first player to score 100 or more points wins.
 """
 
+class Pig(game.Game):
+    """
+    A game of Pig (game.Game)
 
-class NumberGuess(game.Game):
-	"""
-	A number guessing game. (game.Game)
+    Methods:
+    do_roll: Roll the die. (bool)
+    do_stop: Stop rolling and score. (bool)
 
-	Overridden Methods:
-	game_over
-	player_action
-	set_up
-	"""
+    Overridden Methods:
+    __str__
+    game_over
+    set_up
+    """
 
-	categories = ['Other Games']
-	credits = CREDITS
-	name = 'Guess a Number'
-	rules = RULES
+    aliases = {'r': 'roll', 's': 'stop'}
+    categories = ['Dice Games']
+    credits = CREDITS
+    move_query = '\nWould you like to roll or stop? '
+    name = 'Piggy'
+    rules = RULES
 
-	def game_over(self):
-		"""Check to see if the correct guess was made. (bool)"""
-		if self.guess == self.number:
-			# Set the result and inform the player.
-			if self.turns < 6:
-				self.win_loss_draw[0] = 1
-				self.human.tell('You got it in less than six turns. You win!')
-			elif self.turns > 6:
-				self.win_loss_draw[1] = 1
-				self.human.tell('You got it in more than six turns. That counts as a loss.')
-			else:
-				self.win_loss_draw[2] = 1
-				self.human.tell("You got it in exactly six turns. We'll call it a draw.")
-			# Record the score.
-			self.scores[self.human.name] = self.turns
-			return True
+    def __str__(self):
+        """Human readable text representation. (str)"""
+        scores = [(self.scores[player], player) for player in self.players]
+        scores.sort(reverse = True)
+        lines = ['']
+        lines.extend(['{}: {}'.format(player, score) for score, player in scores])
+        lines.extend(['', 'Your turn score is {}.'.format(self.turn_score)])
+        return '\n'.join(lines)
 
-	def player_action(self, player):
-		"""
-		Get a guess from the player. (bool)
+    def do_roll(self, arguments):
+        """
+        Roll the die. (r)
+        """
+        self.die.roll()
+        self.current_player.tell('You rolled a {}.'.format(self.die))
+        if self.die == 1:
+            self.turn_score = 0
+            self.current_player.tell('Your turn is over.')
+            self.current_player.ask('Press enter to continue: ')
+            return False
+        else:
+            self.turn_score += self.die
+            return True
 
-		Parameters:
-		player: The current player. (player.Player)
-		"""
-		guess = player.ask('\nWhat number do you guess? ')
-		if guess.isdigit():
-			guess = int(guess)
-			if 1 <= guess <= 100:
-				self.guess = guess
-				if self.guess < self.number:
-					player.tell('{} is too low.'.format(self.guess))
-				elif self.guess > self.number:
-					player.tell('{} is too high.'.format(self.guess))
-				else:
-					player.tell('{} is the correct number!'.format(self.guess))
-				return False
-			else:
-				player.error('Please guess a number from 1 to 100.')
-				return True
-		else:
-			return self.handle_cmd(guess)
+    def do_stop(self, arguments):
+        """
+        Stop rolling and score the current turn score. (s)
+        """
+        if self.turn_score:
+            self.scores[self.current_player] += self.turn_score
+            self.current_player.tell('You scored {} points this turn.'.format(self.turn_score))
+            self.turn_score = 0
+            return False
+        else:
+            self.current_player.error('\nYou must roll the die at least once before you can score.')
+            return True
 
-	def set_up(self):
-		"""Set up the game. (None)"""
-		self.number = random.randint(1, 100)
-		self.guess = 0
+    def game_over(self):
+        """Check for the end of the game. (bool)"""
+        if self.scores[self.current_player] >= 100:
+            self.wins_by_score()
+            return True
+
+    def set_up(self):
+        """Set up the game. (None)"""
+        self.players = [self.human, PigBot([self.human])]
+        random.shuffle(self.players)
+        self.die = dice.Die()
+        self.turn_score = 0
+
+class PigBot(player.Bot):
+    """
+    A bot for a game of Pig. (player.Bot)
+
+    Overridden Methods:
+    ask
+    """
+
+    def ask(self, prompt):
+        """
+        Get information from the player. (str)
+
+        Parameters:
+        prompt: The question being asked of the player. (str)
+        """
+        if prompt.startswith('Press enter'):
+            return ''
+        elif prompt.startswith('\nWould you like'):
+            if self.game.scores[self] + self.game.turn_score >= 100:
+                return 'stop'
+            elif self.game.turn_score < 25:
+                return 'roll'
+            elif max(self.game.scores.values()) > 75:
+                return 'roll'
+            else:
+                return 'stop'
+        else:
+            super(PigBot, self).ask(prompt)
+
+    def tell(self, *args, **kwargs):
+        """
+        Give information to the player. (str)
+
+        Parameters:
+        The parameters are the same as those for the print function.
+        """
+        if args and isinstance(args[0], Pig):
+            print('')
+        else:
+            super(PigBot, self).tell(*args, **kwargs)
 ```
 
-Now, it may not seem so simple here. But keep in mind that this game is fully ready to drop into the t_games system. Just put in in the other_games folder and it will appear next time you start the menu, and be available with the play command. While playing the game, you will have access to all of the commands common to games in the system, like quit, rpn, credits, and rules. After you play it, the results for the game will be stored, statistics for the game will be displayed, and you will be asked if you want to play again.
+If you look at the code closely, you may notice that there is not enough code here to run a game. However, a lot of the game play is being taken care of by the t_games objects that are being inherited from. I'm going to step through the code in the order it's processed and explain what's going on.
 
-First let's look at the class attributes. The name attribute gives the name of the game as used in the interface. The credits and rule attributes provide the text displayed by the credits and rules commands. Finally, the categories attribute determines where in the interface menu the game will be displayed.
+If the file is named 'piggy_game.py' and stored in a sub-folder of t_games, it will be detected and imported by the t_games interface. (I'm calling it Piggy here to avoid a conflict with the Pig game already in t_games.) The import will load the class definitions. The important part here is the class attributes of the Pig class:
 
-The set_up method will be called first, before game play starts. It picks the number you have to guess, and sets the starting guess to a dummy value.
+* aliases: The aliases for any commands the game uses. If you want aliases for the game itself, those would go into the aka class attribute as a list of strings.
+* categories: This tells the t_games system where to put the game in the game menu.
+* credits: A string with the credits for the game.
+* move_query: The question asked of the player each turn by the default player_action method.
+* name: The name of the game (again, Piggy to not conflict with the game Pig already in t_games)
+* rules: A string with the rules of the game.
 
-Once set_up is done, player_action is called repeatedly. It asks the player for a guess. If that guess is a number, it checks if the guess is in a valid range, and if so, whether it is high, low, or correct. If the guess is not a number, it is assumed to be some other command, and that is processed with the inherited handle_cmd method.
+In addition to credits and rules, you could have an options attribute describing the options for the game. In this trimmed down game we haven't specified any options.
 
-One thing to notice is that there is no game loop to repeatedly get guesses from the user. That is handled by Game.play(). Another thing to note is that if an invalid number is entered, the method returns True instead of False. Returning True keeps the game on the same turn. Returning False ends the turn and starts a new one. So this game does not penalize the player for giving an invalid number.
+If we select Piggy to play from the t_games interface, it will initialize the game, running a bunch of methods we haven't bothered to over ride. Then the interface will run the play method of the Game instance (which you don't want to over ride). That calls the set_up method. First, set_up sets the players attribute. This is important, it determines the players and the order of play. 
 
-If player_action returns False, game_over is called. The game_over method checks to see if the correct guess is made. It then checks for a win, loss, or draw, informing the user which it is, and recording it in the win_loss_draw attribute. It also sets the scores attribute to record the human's score to the number of turns it took for them to guess the number. Both win_loss_draw and scores are important attributes, as they are part of the results returned by the game.
+Here we initialize a PigBot. PigBot inherits its initialization from player.Bot, which we don't see here. We pass PigBot a list of the other players in the game. PigBot will choose a random name for itself. The list of the other players allows the PigBot to avoid choosing the same name as another player. In t_games, names are unique identifiers for players, and are used to track scores. So duplicate names will mess everything up.
 
-There you have it, a basic game in the t_games system. How might we make it less basic? One thing we can do is take advantage of a method that the player class has called ask_int:
+After shuffling the players list to randomize who goes first, we set up the die used in the game. The Die class allows for customization of the die being rolled, but the default Die is just a standard six-sided die. Finally, set_up initializes the turn_score attribute to 0.
 
-```python
-class NumberGuess2(NumberGuess):
-	"""
-	A number guessing game. (game.Game)
+Now Game.play loops through the players list, and runs each of them through the player_action method repeatedly, until player_action returns False. The player_action method is often overridden by games, but for this simple game we can use it's default behavior: print the game instance, and then get a command from the player using the move_query class attribute (see above) as a prompt. If we look at `Pig.__str__`, we see that printing it gives a list of the players and their scores (sorted by score), and the current turn_score.
 
-	Overridden Methods:
-	player_action
-	"""
+So now you can enter a command. If you enter the 'roll' command, it will go to the do_roll method; and if you enter the 'stop' command, it will go to the do_stop command. Also remember the aliases class attribute: you can just enter 'r' or 's'. In addition, Pig inherits a bunch of other do_foo methods from game.Game, allowing you to see the rules, do calcuations, or quit the game prematurely.
 
-	name = 'Guess a Number II'
+If you look at the do_roll method, it rolls the die. If the result is one, the player's turn is over, and the turn_score is reset to zero. Otherwise, the roll is added to the current turn_score. Note the return value. If the turn is over, do_roll returns False. This is returned to player_action, which returns it to play. The play method then ends the current player's turn and moves on to the next player. If the return value is True, play continues with the current player, and sends them back to player_action.
 
-	def player_action(self, player):
-		"""
-		Get a guess from the player. (bool)
+You will note that games have a current_player attribute, to tell you who the current player is. In the do_roll method, we use the ask and tell methods of the Player objects. For human players, ask is a wrapper for input, and tell is a wrapper for print. As you will see later, bot players override these methods to determine what their action will be. There is also an error method. For humans, error is just another wrapper for print, but the default behavior for bots is to raise a BotError. There are also other ask methods, like ask_int, ask_card, and ask_int_list, which handle getting valid input of particular types.
 
-		Parameters:
-		player: The current player. (player.Player)
-		"""
-		guess = player.ask_int('\nWhat number do you guess? ', low = 1, high = 100)
-		if isinstance(guess, int):
-			self.guess = guess
-			if self.guess < self.number:
-				player.tell('{} is too low.'.format(self.guess))
-			elif self.guess > self.number:
-				player.tell('{} is too high.'.format(self.guess))
-			else:
-				player.tell('{} is the correct number!'.format(self.guess))
-			return False
-		else:
-			return self.handle_cmd(guess.format(self.guess))
+If we decide to stop rolling, the do_stop method is similar to do_roll. If we have rolled (turn_score > 0), it adds the turn_score to the player's score. Note that the scores attribute is set up automatically by game.Game, and starts with a zero score for each player. If you haven't rolled, you are given a message that you must roll before you can score. Note that this goes to the previously mentioned error method. For humans it doesn't matter if you use error or tell. However, error raises an exception for bots, which can help pinpoint problems with their AI programming.
+
+Now let's look at what happens when it's the bot's turn. PigBot's ask method knows what the questions it can be asked are. If it rolled a one, it returns an empty string, the bot version of pressing enter. If it is asked to roll or stop, it uses its game attribute to check the state of the game. Each player object has a link back to the game through its game attribute. Theoretically, you could use this to allow your bots to cheat, but we don't do that around here. 
+
+The PigBot strategy is pretty simple. If it has a big enough turn_score to win, it stops. Otherwise it rolls until it gets 25 or more points. However, it keeps going and tries to win if it's opponent is within 25 points of winning.
+
+PigBot's tell method just checks for the game instance, in which case it just prints a blank line. This is pretty common for bots, as the printing the game instance often gives secret information to the player, like their hand of cards. However, if the parameter is a string, it sends it to Bot.tell. Bot.tell looks at the string, and replaces instances of 'you' or 'your' with the bot's name (before printing the string). That way your game output looks like this:
+
+```
+Damon: 0
+Buckaroo: 0
+
+Your turn score is 6.
+
+Would you like to roll or stop? s
+You scored 6 points this turn.
+
+Damon rolled a 4.
+
+Damon rolled a 1.
+Damon's turn is over.
 ```
 
-The ask_int method is specifically designed for getting integers from the user. Here we specify the high and low parameters to indicate the range of allowed integers. Alternatively, you can provide a valid parameter that is a list or tuple of the allowed values. Here it makes more sense to use low and high. You can also provide a default parameter for when the user just hits enter. The ask_int method will take care of repeatedly asking the user for a number until a valid one is entered.
+So you can just use 'you' and 'your' and the output will come out correctly, from the human's perspective.
 
-Now remember, we were treating non-number strings as commands. The ask_int method is aware of this, and if the user's input is not an integer, it is returned by ask_int as a string. So we check to see if the returned guess is an integer. If it is, we know it's in the valid range, and we just check for low, high, or correct. If guess is not an integer, we try to process it as a command.
+Finally, there is the game_over method. At the end of each turn (when player_action returns False), Game.play checks the game_over method. If game_over returns True, the game ends. Pig's game_over method checks to see if the current player has won (scored 100 or more). If it has, game_over calls the wins_by_score method. This is a preset method that determines the winner by the highest score, sets the appropriate class attributes based on the various scores, and displays the results to the human. This is enough for a lot of games, but game_over is often overridden. For example, Hearts doesn't use this because the lowest score wins, and Backgammon doesn't use this because the winner depends on where the pieces are.
 
-Since we're putting all this effort into catching a processing commands, why don't we make some?
-
-```python
-class NumberGuess3(NumberGuess):
-	"""
-	A number guessing game. (game.Game)
-
-	Overridden Methods:
-	player_action
-	"""
-
-	aliases = {'m': 'minus', 'p': 'plus'}
-	name = 'Guess a Number III'
-
-	def check_guess(self):
-		"""Check if a guess is low, high, or correct. (None)"""
-		if self.guess < self.number:
-			self.human.tell('{} is too low.'.format(self.guess))
-		elif self.guess > self.number:
-			self.human.tell('{} is too high.'.format(self.guess))
-		else:
-			self.human.tell('{} is the correct number!'.format(self.guess))
-
-	def do_minus(self, argument):
-		"""
-		Subtract the argument from the guess, and guess the result. (m)
-		"""
-		if argument.isdigit() and self.guess - int(argument) >= 0:
-			self.guess -= int(argument)
-			self.check_guess()
-			return False
-		else:
-			self.human.error('Invalid argument to minus: {!r}.'.format(argument))
-			return True
-
-	def do_plus(self, argument):
-		"""
-		Add the argument to the guess, and guess the result. (p)
-		"""
-		if argument.isdigit() and self.guess + int(argument) <= 100:
-			self.guess += int(argument)
-			self.check_guess()
-			return False
-		else:
-			self.human.error('Invalid argument to plus: {!r}.'.format(argument))
-			return True
-
-	def player_action(self, player):
-		"""
-		Get a guess from the player. (bool)
-
-		Parameters:
-		player: The current player. (player.Player)
-		"""
-		guess = player.ask_int('\nWhat number do you guess? ', low = 1, high = 100)
-		if isinstance(guess, int):
-			self.guess = guess
-			self.check_guess()
-			return False
-		else:
-			return self.handle_cmd(guess.format(self.guess))
-```
-
-The first thing to note is the aliases class attribute. This allows us to assign 'shortcuts' for the commands we create. In this case, we can use 'm' for the 'minus' command and 'p' for the 'plus' command. We have also refactored the check_guess method out of the player_action method. This makes it available to our minus and plus commands, which give new ways to guess another number. 
-
-Using do_something as a method name makes 'something' a command in t_games. You may remember this from the cmd module. So the new do_minus and do_plus methods make minus and plus commands in the game. They allow you to make relative adjustments to your previous guess, and guess the adjusted number. Note how if you enter a valid number as the argument to the command, the methods return False, otherwise they return True. This values is then returned by handle_cmd, and then returned by player_action, thus keeping the same methodology of not penalizing the player for an invalid guess. Also note that the docstrings for do_plus and do_minus don't use the same format as the other methods I've written. The docstrings are the help text for the commands, so you can type 'help plus' and get the explanation given in the docstring.
-
-Those are the basics of programming a game for the t_games system. Hopefully that's enough for you to get started with. If it's not, check out the [[Programming Games]] page, which has more detail on what is going on under the hood, or [[Programming Solitaire Games]] and [[Rule Checkers]] for details on games based on the Solitaire and MultiSolitaire classes. Or check out the Game class itself and the games that have already been programmed as sub-classes of it.
+So that's how to program a basic game that works in the t_games system. For more details on what the base Game class methods are doing, what are important instance attributes, and how to set up options for your game, please see [[Programming Games]]. If you are interested in solitaire games, checkout out [[Programming Solitaire Games]] and [[Rule Checkers]] for details on the Solitaire and MultiSolitare classes.
