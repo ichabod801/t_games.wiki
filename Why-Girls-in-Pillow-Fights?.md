@@ -38,6 +38,7 @@ Hamurabi | Cribbage | stop the next set of rats
 Hamurabi | Yacht | +1 to grain yield next turn
 Hangman | Craps | Get a random correct letter for free.
 Hearts | Calvin Cards | Force random play for the rest of the trick.
+Hearts | Ten Thousand | Lose 5 points if there is a pair in the trick.
 Hunt the Wumpus | Pig | giant bats
 Hunt the Wumpus | Battleships | moves the wumpus
 Hunt the Wumpus | Hangman | learn where the nearest pit is
@@ -79,6 +80,8 @@ Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
 Strategy | Roulette | Switch two adjacent cards in a pile.
+Ten Thousand | Yacht | Get a one reroll this turn.
+Ten Thousand | Yukon | Change one die by one pip.
 Thoughtful Solitaire | Chess | Move a tableau card to the top of its pile.
 Thoughtful Solitaire | Klondike | Move a reserve card to the top of its pile.
 Yacht | Rock-Paper-Scissors | Change one die to a 3.
@@ -128,6 +131,7 @@ Snakes and Ladders | Square #81 is a gipf across to sqaure #81. | Flutter
 Solitaire Dice | I don't understand. | PigWump
 Spider | Only the spider crawls the web. | Sparrow
 Strategy | That does not compute. | WumpBat
+Ten Thousand | Like, well, I mean, you know ... What was the question again? | Beech
 Thoughtful Solitaire | That's exactly what I was thinking! | Moss
 Wumpus | You're hunting a wumpus, not a gipf. | Hub
 Yacht | No hablo Ingles. | BatPig
