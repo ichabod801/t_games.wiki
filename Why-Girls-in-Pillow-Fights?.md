@@ -80,7 +80,7 @@ Spider | Bisley | Build up or down in rank once.
 Spider | Freecell | Move a stack regardless of suit once.
 Strategy | Monte Carlo | Reverse one tableau pile.
 Strategy | Roulette | Switch two adjacent cards in a pile.
-Ten Thousand | Yacht | Get a one reroll this turn.
+Ten Thousand | Pyramid| Get a one reroll this turn.
 Ten Thousand | Yukon | Change one die by one pip.
 Thoughtful Solitaire | Chess | Move a tableau card to the top of its pile.
 Thoughtful Solitaire | Klondike | Move a reserve card to the top of its pile.
