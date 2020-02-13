@@ -6,6 +6,7 @@
   * [[Programming Games]]
   * [[Programming Solitaire Games]]
     * [[Rule Checkers]]
+  * [[Upgrading Card Games (v0.50.55a1)]]
   * [[Requirements for t_games Games]]
 * Games
   * [[Current Game List]]
