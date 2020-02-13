@@ -2,4 +2,4 @@ This is the t_games wiki, and it's going to be kind of random for a while. There
 
 Damn. I went and organized it. Sorry, it's my [[OCF]].
 
-The code count after issue #307 (Calvin Cards) is 19,055 lines of code, 12,314 lines of comments, and 4,066 blank lines.
+The code count after version 0.50.51a1 is 33,659 lines of code, 19,636 lines of comments, and 8,424 blank lines.
