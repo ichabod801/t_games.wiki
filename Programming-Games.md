@@ -158,7 +158,7 @@ Here are the details on all of the parameters to the add_option call, which are 
 
 * name: The name of the option. How the option is specified from the menu interface.
 * aliases: A list of other names for the option.
-* converter: A function that returns the option setting in the correct type. Defaults to str. Checks each item in a list setting.
+* converter: A function that returns the option setting in the correct type. Defaults to str. Converts each item in a list setting.
 * default: The default value to assign if the option is not specified by the user. If default is None, no action is taken unless the user provides the option. If default is a list or tuple, the user provided value will be read in as a list.
 * value: The value to provide if the option is given without specifying a setting. If the 'map' action is specified, this should be a dictionary that the values come from. For the 'bot' action, if value is None the user is expected to provide parameters to the bot class. Otherwise, the value for the 'bot' action should be a tuple of parameters to the bot class, to be provided using `*args`.
 * target: The attribute the setting is to be stored in. Defaults to name. For the 'bot' action, the target is the key to the bot_class dictionary attribute of the game. The value of that key should be a
@@ -171,7 +171,7 @@ subclass of player.Bot.
   * bot: This is a special action described below.
 * question: The question to ask the user if no options are provided from the interface. If the question string ends in 'bool', 'bool' is removed from the question string, and the question is asked a yes/no question. A yes answer applies the value, and no answer applies the default.
 * valid: A list or other container containing all of the valid responses. 'setting in valid' must be True for a setting to be applied. The default for valid is an AllRange object, such that 'foo in AllRange()' is always True. valid should contain lists in a list setting.
-* check: A function taking one parameter, that returns True if the parameter is a valid setting. Checks the each item in a list for list settings.
+* check: A function taking one parameter, that returns True if the parameter is a valid setting. Checks the whole list for list parameters.
 * error_text: Extra text displayed when a user enters an invalid setting in response to the question.
 
 Bot options are handled through the bot action. For the bot action, the target of the option definition is used as a key for the game's bot_classes attribute. The bot_classes attribute should be a dictionary of string keys with values that sub-classes of player.Bot. The setting provided is used as the parameters to create an instance of the bot class. If no setting is provided, the value of the option definition is checked. If it is True (using the is operator, not the equality operator), the default parameters of the bot class are used. Otherwise the definition's value is used as the parameters for the bot class using `*args`. If a sequence is provided as a setting, it is used as the parameters for the bot class using `*args`. Otherwise, the setting is provided as a single parameter to the bot class. Bot classes created this way are appended to game.players.
