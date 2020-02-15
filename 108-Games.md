@@ -47,6 +47,6 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
 * aces up (solitude site)
 * aces and kings, demons and thieves (by Thomas Warfield, pretty good solitaire site)
 * quadrille, sultan, single rail, olga, step-up, monte carlo, interregnum, labyrinth, flip flop, st. helena, crescent, bouquet, kings, striptease. (review of Parlett's Solitaire, picking an interesting one with odds in favor (if possible) from each chapter.) Also note that Terrace is one of his top three recommendations.
-* calvin cards: A solitaire game that starts randomly, and the rules change over the course of the game.
+* DoubleCell (freecell with two decks, there are implementations out there under FreeCell Two Decks). This would allow me to test problems with errors in MultiSolitaire.
 
 Note that in the current plan for the initial release, there are no games starting with the letters E, J, O, U, V, or X.
