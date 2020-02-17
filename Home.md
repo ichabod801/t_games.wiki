@@ -1,5 +1,7 @@
 T_games is a package of old-school text games, including classic computer games like Hunt the Wumpus and Hamurabi, classic tabletop games like Chess, Liar's Dice, Hearts, and Blackjack, and a variety of Solitaire games like Klondike, FreeCell, and Spider. It also provides a framework for writing text games in Python, with classes for boards, cards, and dice.
 
+Part of the t_games philosophy is to be as accessible as possible. To that end, t_games uses only built-in packages, and supports versions 2.7 and 3.0+.
+
 Features:
 
 * Unified command oriented interface
