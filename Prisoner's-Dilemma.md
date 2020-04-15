@@ -1,4 +1,4 @@
-Here are some more strategies for possible coding:
+Look for other repositories on GitHub. Also, here are some from the defunct prisoners-dilemma.com:
 
 17) Generous Tit for Tat (GTFT): Same as TFT, except that it cooperates with a probability q when the opponent defects. [KOM68]
 
