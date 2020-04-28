@@ -7,7 +7,7 @@ Most of the information I have about the design of the whole package is based on
 There is also some semi-hidden information about gipfing:
 
 * [[What Graph Plan?]]
-* [[Why Girls in Pillow Fights]]
+* [[Why Girls in Pillow Fights?]]
 
 Note that gipfing is based on the abstract board game Gipf by Kris Burm, and a series of six related game. That's where I got the idea of winning another game allowing you to make a special move in the current game.
 
