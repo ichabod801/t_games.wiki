@@ -37,7 +37,7 @@ That's a lot simpler than most t_games you are going to see, even considering th
 
 ### Rule Checkers
 
-First we have the set_checker method. That sets the lists of functions that validate moves based on the rules for the specific solitaire game being played. First is build_checkers, which checks stacks of cards (including single cards) moving moving on(to) the tableau. Note that this checks the whole stack, not that each card in the stack is correctly on top of the previous card. So it just checks build_one, which is the rule that you can only make a move if you could make it one card at a time, using the free cells and empty lanes. The build_checkers attribute is often empty, and is empty in Klondike, for example.
+First we have the set_checker method. That sets the lists of functions that validate moves based on the rules for the specific solitaire game being played, known as the [[Rule Checkers]]. First is build_checkers, which checks stacks of cards (including single cards) moving moving on(to) the tableau. Note that this checks the whole stack, not that each card in the stack is correctly on top of the previous card. So it just checks build_one, which is the rule that you can only make a move if you could make it one card at a time, using the free cells and empty lanes. The build_checkers attribute is often empty, and is empty in Klondike, for example.
 
 Next is lane_checkers, which is similar to build_checkers, but it checks moving stacks of cards into empty lanes. Here, again, it checks that the move could be done one card at a time. In Klondike it would check that the base card of the stack being moved is a king.
 
@@ -58,7 +58,7 @@ You will note that super() was used to call the parent class's set_checker() met
 
 The set_checkers method also sets the dealers attribute. These functions deal the initial layout of the cards. For FreeCell ([deal_all]), it simply deals all the cards out onto the tableau. Klondike, on the other hand, uses [deal_klondike, deal_stock_all]. These deal the standard Klondike layout of seven piles in increasing size, and then deals the rest of the cards into the stock.
 
-As of version 27.x of t_games, there are 56 rule checker functions defined in t_games/card_games/solitaire_games/rule_checkers.py. You can make a wide variety of solitaire games with just the rule checker functions defined there and the solitaire options described in the next section. If you want to go beyond that you will need to write your own rule checkers, and maybe override methods of the Solitaire class. For information on that, check out the More details section, below.
+As of version 50.x of t_games, there are 76 rule checker functions defined in t_games/card_games/solitaire_games/rule_checkers.py. You can make a wide variety of solitaire games with just the rule checker functions defined there and the solitaire options described in the next section. If you want to go beyond that you will need to write your own rule checkers, and maybe override methods of the Solitaire class. For information on that, check out the More details section, below.
 
 ### Solitaire Options
 
