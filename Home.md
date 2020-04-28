@@ -1,6 +1,6 @@
 T_games is a package of old-school text games, including classic computer games like Hunt the Wumpus and Hamurabi, classic tabletop games like Chess, Liar's Dice, Hearts, and Blackjack, and a variety of Solitaire games like Klondike, FreeCell, and Spider. It also provides a framework for writing text games in Python, with classes for boards, cards, and dice.
 
-Part of the t_games philosophy is to be as accessible as possible. To that end, t_games uses only built-in packages, and supports versions 2.7 and 3.0+.
+Part of the t_games philosophy is to be as accessible as possible. To that end, t_games uses only built-in packages, and supports versions 2.7 and 3.0+. 
 
 Features:
 
@@ -13,7 +13,7 @@ Features:
 * RPN Calculator for in game calculations
 * User settable short cuts
 * Open source (GPLv3+)
-* Automatically detects games added to the system by the user.
+* Automatically detects games added to the system by the user. For info on adding games to the interface, please see [[Game Objects]].
 * Provides a framework for game design with classes for boards, cards, dice, games, game options, and players.
 * Allows for tournaments between AI 'bots' for each game.
 
@@ -64,4 +64,4 @@ Current complete game list:
 * Yacht
 * Yukon
 
-The code count after version 0.50.51a1 is 33,659 lines of code, 19,636 lines of comments, and 8,424 blank lines.
+The code count after version 0.50.149a1 is 33,567 lines of code, 19,707 lines of comments, and 8,433 blank lines. If you wish to contribute to the repository, please read [[Development Process]].
