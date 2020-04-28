@@ -1,6 +1,6 @@
 * [[Development Process]]
   * [[Style Guide]]
-* Game Objects
+* [[Game Objects]]
   * [[Flags]]
   * [[A Simple Game]]
   * [[Programming Games]]
