@@ -5,6 +5,7 @@
   * [[A Simple Game]]
   * [[Programming Games]]
   * [[Programming Solitaire Games]]
+    * [[Location Specifiers]]
     * [[Rule Checkers]]
   * [[Upgrading Card Games (v0.50.51a1)]]
   * [[Requirements for t_games Games]]
