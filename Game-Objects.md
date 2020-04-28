@@ -15,6 +15,6 @@ If you don't care for the standard Game.game methods, you can override everythin
   * An interface.Interface object representing the interface the command came from.
   * A boolean object as a flag for silencing certain game messages.
 * The class will need a play method that takes no parameters, to start the game going.
-  * The play method needs to return a results list of [wins, losses, draws, human score, turns played, an integer with bitwise flags, a string of options used] See game.Game.play docs for more information.
+  * The play method needs to return a results list of [wins, losses, draws, human score, turns played, an integer with bitwise [[flags]], a string of options used] See game.Game.play docs for more information.
 
 Those three things should allow your game to work with the t_games interface.
