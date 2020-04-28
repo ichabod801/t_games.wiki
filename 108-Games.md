@@ -20,7 +20,7 @@ Originally, the plan was to have an initial release about [[60 games|Original Ga
 * other
   * rouge-like: rogue
 * other
-  * other: prisoner's dilemma, the dollar game (both for bots/tournaments)
+  * other: prisoner's dilemma, [[The Dollar Game]] (both for bots/tournaments)
   * word: 20 questions
   * fight club: boxing game, name an attack, outcome result of stats/skills/opponent's attack. Graduate to project mayhem, homework assignments, each one a series of tasks with different choices of solutions, must choose best for your skills/stats.
 * puzzles: Sliding puzzle, mastermind, math quiz, mine sweeper
