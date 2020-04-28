@@ -1,8 +1,8 @@
 This is the original list of games (sort of) that I had planned to make for the first release of t_games. Once I got working on it, even in retirement, I realized it was too much. Of course, starting over twice didn't help, but it is what it is.
 
 * board
-  * displace: Mancala, [[Chess]], *Battleships*
-  * race: *Backgammon*, [[Snakes and Ladders]]
+  * displace: Mancala, *[[Chess]]*, *Battleships*
+  * race: *Backgammon*, *[[Snakes and Ladders]]*
   * space: *Connect Four*, Halma
 * card
   * solitaire
@@ -22,10 +22,10 @@ This is the original list of games (sort of) that I had planned to make for the 
       * builders: *Canfield*, *Forty Thieves*, *Klondike*
       * other: *Monte Carlo*, Accordion
 * card
-  * trick: Hearts, Spades
+  * trick: *Hearts*, Spades
   * matching: *Cribbage*, Snip Snap Snorem
   * shedding: *Crazy eights*, Spit
-  * rummy: Rummy, Tonk
+  * rummy: *Gin Rummy*, Tonk
   * accumulating: [[War]], *Ninety-Nine*
   * other: [[Golf II]], [Peace and Love](http://xenomind.com/index.php?title=Peace_and_Love)
 * dice
@@ -36,12 +36,12 @@ This is the original list of games (sort of) that I had planned to make for the 
 * gambling
   * dice: *[[Craps]]*, Mexico
   * cards: *Blackjack*, Baccarat
-  * other: *Roulette*, [[Slot Machines]]
+  * other: *Roulette*, *[[Slot Machines]]*
 * other
   * adventure: *Hunt the Wumpus*, [[Adventure]]
-  * simulation: *Hamurabi*, [[Space Traders]], [[Global Thermonuclear War]]
+  * simulation: *Hamurabi*, [[Space Traders]], *[[Global Thermonuclear War]]*
   * word: *Hangman*, Ghost
-  * other: *RPS(LS)*, Number guessing game
+  * other: *RPS(LS)*, *Number guessing game*
 
 Games in italics have already been coded.
 
