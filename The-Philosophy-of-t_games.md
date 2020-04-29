@@ -1,0 +1,7 @@
+The first idea is that it should be as accessible as possible. For that reason it is written to work in 2.7 and 3.0+. Yeah, 2.7 is dead at this point, but the original versions of t_games significantly predate that point. And some people are going to be stuck with 2.7 for a long time due to bosses not wanting to put resources into upgrading. This may require reinventing the wheel from time to time, but that can be fun too.
+
+The second idea is quality. Yeah, it's a dinky little text interface. but that doesn't mean it can't be a *really good* dinky little text interface. And I've been on the customer side of big software projects. We were promised quality, and any time we pointed out that we weren't getting quality, the contractors would say "Well, that would be an enhancement, and we would need to add that to the contract." So consider this my little rude gesture to the idea that quality is an enhancement.
+
+The third idea is to write for the programmer. I've tried to make this a system that is easy to write a game for. I don't know if I succeeded, but I tried. If you've come this far, maybe you could write a game in the system and tell me how hard it was.
+
+The fourth idea is that if you want speed, play a video game. How long it takes you to play a game is not recorded, and it will never be recorded. The only place speed comes up is when shooting in Oregon Trail, and only because that was in the original game.
