@@ -1,5 +1,6 @@
 * [[Development Process]]
   * [[Style Guide]]
+  * [[The Philosophy of t_games]]
 * [[Game Objects]]
   * [[Flags]]
   * [[A Simple Game]]
