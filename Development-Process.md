@@ -1,5 +1,3 @@
-I had all sorts of grand ideas and intricate plans on how to run this project. But the more I try to figure out retirement, the more I realize that the part of it I really need to work on is relaxing. So I'm going to try and relax on this.
+There is no more development process. After three years, I want to move on. I got t_games to a point where I could consider it "finished," and that's where it is.
 
-I want quality. But I want to relax my way to it. I'm not sure how to do that just yet, so I'm just going to make it up as I go along.
-
-More info is coming on this, and should be here by the end of May 2020. If you are interested in my thought process behind the scenes, you can check out [[Design Notes]].
+If you are interested in my thought process behind the scenes, you can check out [[Design Notes]] or [[The Philosophy of t_games]].
